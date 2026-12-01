@@ -1,6 +1,19 @@
 {
-  "lastUpdated": "2026-12-01T19:19:10.699Z",
+  "lastUpdated": "2026-12-01T19:22:03.918Z",
   "threads": [
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#C2410C",
+      "summary": "Somerled Designs job came in with an expired job status even though the client is on the second round of its contract; asks to confirm the new short link is tied to the current Jotform.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/1",
+      "note": "Records now read In Progress and the form matches Somerled recent orders; Clark asked Caitlin whether the status flipped on its own or was changed. Next action is Caitlin.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796152381825?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796152381825&createdTime=1796152381825",
+      "owner": "Caitlin",
+      "lastVerified": "2026-12-01"
+    },
     {
       "author": "Stephenie Yong",
       "initials": "SY",
