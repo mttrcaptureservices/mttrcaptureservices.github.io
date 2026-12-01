@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T04:42:37.532Z",
+  "lastUpdated": "2026-12-01T19:19:10.699Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -7,34 +7,18 @@
       "color": "#0E7C86",
       "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.",
       "statusCls": "badge-waiting",
-      "status": "Awaiting team input",
+      "status": "Awaiting decision",
       "date": "11/26",
       "jiraKey": "COP-2181",
-      "note": "Ricardo asked Kailyn Jelniker for input; Gisele Tan says other regions may use the note, so a decision is needed before removal.",
+      "note": "Ricardo asked Kailyn on 11/30 9:15 PM to approve removing the Photography Services note; no answer yet. Next action is Kailyn.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1795615001619)",
       "reactions": [
         "👀 (eyes-right)",
         "❓"
       ],
       "reactionsUnread": false,
-      "lastVerified": "2026-11-30"
-    },
-    {
-      "author": "Troy Lowry",
-      "initials": "TL",
-      "color": "#B4533C",
-      "summary": "Wants Spec Ops 2.0 confirmation emails sent jointly to client, CT and coordinator with project documents, matching the legacy base.",
-      "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
-      "date": "11/17",
-      "jiraKey": "COP-2178",
-      "note": "Joint email is built; Ricardo asked Troy whether it should replace or add to the current confirmation emails. Troy owes the answer.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1794942984469)",
-      "reactions": [
-        "👀 (eyes-right)"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-01",
+      "owner": "Kailyn"
     }
   ]
 }
