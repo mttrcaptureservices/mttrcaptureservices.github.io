@@ -1,37 +1,4 @@
 {
-  "lastUpdated": "2026-12-01T20:12:53.801Z",
-  "threads": [
-    {
-      "author": "Stephenie Yong",
-      "initials": "SY",
-      "color": "#0E7C86",
-      "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting decision",
-      "date": "11/26",
-      "jiraKey": "COP-2181",
-      "note": "Ricardo asked Kailyn on 11/30 9:15 PM whether to remove the photography note from the confirmation email; no answer yet. Owner: Kailyn.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1795615001619)",
-      "reactions": [
-        "👀 (eyes-right)",
-        "❓"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-01",
-      "owner": "Kailyn"
-    },
-    {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#2E7D32",
-      "summary": "Got access to the new AT bulk upload interface; now asks for edit access (currently view only) to the AT Bulk Importer - Capture Data - Official Excel file.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting fix",
-      "date": "11/30",
-      "note": "Follow-up posted 12/1 10:51 AM, unanswered. Ricardo owns the file permission; root carries a checkmark from the earlier access request.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796072247481?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796072247481&createdTime=1796072247481",
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-01"
-    }
-  ]
+  "lastUpdated": "2026-12-01T20:45:00Z",
+  "threads": []
 }
