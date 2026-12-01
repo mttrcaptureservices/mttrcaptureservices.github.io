@@ -1,4 +1,18 @@
 {
-  "lastUpdated": "2026-12-01T20:45:00Z",
-  "threads": []
+  "lastUpdated": "2026-12-01T21:13:18.857Z",
+  "threads": [
+    {
+      "author": "Don Fraser",
+      "initials": "DF",
+      "color": "#2E86AB",
+      "summary": "Asks to move a Spec Ops job (Midway TK-28630) from the legacy Spec Ops base to the 2.0 base so it is consistent with other jobs.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting fix",
+      "date": "12/1",
+      "note": "Job exists in legacy as two Pending records; Ricardo or Snehal need to recreate it in 2.0 and retire the legacy copies. No ticket filed (one-off data move).",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796157209705?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796157209705&createdTime=1796157209705",
+      "owner": "Ricardo",
+      "lastVerified": "2026-12-01"
+    }
+  ]
 }
