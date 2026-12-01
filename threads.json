@@ -1,45 +1,57 @@
 {
-  "lastUpdated": "2026-12-01T22:10:00Z",
+  "lastUpdated": "2026-12-01T22:50:00Z",
   "threads": [
     {
-      "author": "Stephenie Yong", "initials": "SY", "color": "#0E7C86",
-      "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.",
-      "statusCls": "badge-waiting", "status": "Awaiting team input", "date": "11/25", "jiraKey": "COP-2181",
-      "note": "Ricardo asked Kailyn Jelniker for input; other regions may use the note, so a decision is needed before removal.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1795615001619)",
-      "reactions": ["👀 (eyes-rightmttp)", "❓"], "reactionsUnread": false
-    },
-    {
-      "author": "Freddy Arias", "initials": "FA", "color": "#6B4FA0",
-      "summary": "Requests access to the new AT job ingester interface; currently shows no access.",
-      "statusCls": "badge-todo", "status": "Needs response", "date": "11/30",
-      "note": "Has 👀 but no reply or Jira visible in the thread; Ricardo or Kailyn Jelniker owes access or a reply.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796072247481)",
-      "reactions": ["👀 (eyes-rmttp)"], "reactionsUnread": false
-    },
-    {
-      "author": "Don Fraser", "initials": "DF", "color": "#2F6DB5",
-      "summary": "Wants job JOBID6719658291219947635 (Midway TK-28630) moved from the legacy Spec Ops base to the Spec Ops 2.0 base.",
-      "statusCls": "badge-waiting", "status": "Awaiting team", "date": "12/1",
-      "note": "Job exists in legacy as two Pending records; a teammate must recreate it in 2.0 and retire the legacy copies. Don confirmed the scope.",
+      "author": "Don Fraser",
+      "initials": "DF",
+      "color": "#2E6FBA",
+      "summary": "Asks to move job JOBID6719658291219947635 (Midway TK-28630) from the legacy Spec Ops base to the 2.0 Spec Ops base so it matches the others.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting team",
+      "date": "12/1",
+      "note": "Job exists in legacy as two Pending records; a teammate must recreate it in 2.0 and retire the legacy copies. Don confirmed the paraphrase.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796157209705)",
-      "reactions": ["👀 (eyes-rmttp)"], "reactionsUnread": false
+      "reactions": ["👀"],
+      "reactionsUnread": false
     },
     {
-      "author": "Caitlin Suh", "initials": "CS", "color": "#C2557B",
-      "summary": "JOBID6719565473227080264 has no child record, though Caitlin remembers 2 line items being created when she triggered the automations.",
-      "statusCls": "badge-investigating", "status": "Investigating", "date": "12/1",
-      "note": "Acknowledged in thread at 2:07 PM. No Jira yet because the Jira tool was unavailable this run; Ricardo owes the investigation and ticket.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796160148726)",
-      "reactions": ["👀 (eyes-rightmttp)"], "reactionsUnread": false
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#7A4FB5",
+      "summary": "Needs access to the new AT job ingester and edit access to the AT Bulk Importer - Capture Data - Official.xlsx; has three bulk orders waiting.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting access grant",
+      "date": "11/30",
+      "note": "Ricardo asked Adjet Kodia to open edit access to the template for the Capture Services team; Adjet owes the next action. Freddy is waiting.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796072247481)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     },
     {
-      "author": "Troy Lowry", "initials": "TL", "color": "#B4533C",
-      "summary": "Waymo signed a large contract and needs only 1 scheduling date field on the Jotform (https://go.mp/5oixvq); asks to remove one of the date spaces.",
-      "statusCls": "badge-todo", "status": "Needs response", "date": "12/1",
-      "note": "Has 👀 but no reply or Jira visible in the thread; Ricardo owes the Jotform change or a reply.",
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#B4533C",
+      "summary": "Asks to remove one of the two scheduling-date spaces on the Waymo JotForm (https://go.mp/5oixvq) since Waymo needs a single date per location.",
+      "statusCls": "badge-todo",
+      "status": "No reply yet",
+      "date": "12/1",
+      "note": "Has a 👀 reaction but no thread reply yet; Ricardo/team owes an acknowledgement and the JotForm change.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796162255072)",
-      "reactions": ["👀 (eyes-rmttp)"], "reactionsUnread": false
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#0E7C86",
+      "summary": "JOBID6719565473227080264 has no child record, though she recalls two line items when automations first ran.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/1",
+      "note": "Ricardo is looking into what happened to the two line items; Caitlin confirmed the understanding. Ricardo owes findings.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796160148726)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     }
   ]
 }
