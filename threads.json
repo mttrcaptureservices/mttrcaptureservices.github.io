@@ -1,10 +1,68 @@
 {
-  "lastUpdated": "2026-12-02T19:15:00Z",
+  "lastUpdated": "2026-12-02T23:10:00Z",
   "threads": [
-    {"author": "Freddy Arias", "initials": "FA", "color": "#5B6FD6", "summary": "Payouts on 22 Welltower Canada SENIORCANCOGIR112526 jobs flipped from USD to CAD; asks to switch them back to USD so confirmation emails can be resent.", "statusCls": "badge-investigating", "status": "Investigating", "date": "12/2", "note": "Acknowledged in thread; no Jira created yet because Jira tools were unavailable this run. Ricardo needs to log a ticket and fix the currency.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'CT payouts switched from USD to CAD')", "reactions": ["👀"], "reactionsUnread": false},
-    {"author": "Gisele Tan", "initials": "GT", "color": "#C2185B", "summary": "Booking form submission for Groupe Barrière - Hotel Fouquet never reached Airtable; duplicate Courchevel records created under two clients.", "statusCls": "badge-waiting", "status": "Waiting on requester", "date": "12/1", "note": "Cause (missing price type) fixed; asked Gisele which JOBID is the duplicate to delete. Gisele owes the answer.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'Booking Form submission not received')", "reactions": ["👀"], "reactionsUnread": false},
-    {"author": "Troy Lowry", "initials": "TL", "color": "#B4533C", "summary": "Waymo needs a single scheduling date per location; asks to remove the second date field from their order Jotform.", "statusCls": "badge-todo", "status": "Jira queued", "date": "12/1", "jiraKey": "COP-2184", "note": "Ticket open and unassigned to work; Ricardo owes the Jotform change.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'Waymo needs only 1 date')", "reactions": ["👀"], "reactionsUnread": false},
-    {"author": "Freddy Arias", "initials": "FA", "color": "#5B6FD6", "summary": "Needs access to the new AT job ingester (currently says no access).", "statusCls": "badge-waiting", "status": "Waiting on teammate", "date": "11/30", "note": "Adjet Kodia owes editor access; Freddy was told to download a copy in the meantime.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'Grant access to new AT job ingester')", "reactions": ["👀"], "reactionsUnread": false},
-    {"author": "Stephenie Yong", "initials": "SY", "color": "#0E7C86", "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.", "statusCls": "badge-waiting", "status": "Awaiting team input", "date": "11/25", "jiraKey": "COP-2181", "note": "Ricardo asked Kailyn Jelniker to approve removal; Gisele Tan says other regions may use the note. Decision owed by Kailyn.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message 'Request to remove NOTE: Photography Services')", "reactions": ["👀", "❓"], "reactionsUnread": false}
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#0E7C86",
+      "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting team input",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Ricardo asked Kailyn Jelniker to approve removal; Gisele Tan says other regions may use the note, so Kailyn owes a decision.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1795615001619)",
+      "reactions": [
+        "👀",
+        "❓"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Gisele Tan",
+      "initials": "GT",
+      "color": "#7A4FB5",
+      "summary": "Hotel Fouquet booking form submissions never reached Airtable; cause was a dummy client record with no price type, and a duplicate Courchevel job now exists under two clients.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/1",
+      "note": "Ricardo asked which JOBID (6719432384127438029 vs 6719918639014385374) is the duplicate to delete; Gisele owes the answer.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796181634979)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#C77D1A",
+      "summary": "Payouts on 22 Welltower Canada SENIORCANCOGIR112526 jobs flipped from USD to CAD; wants them set back to USD so confirmation emails can be resent.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/2",
+      "note": "Ricardo is investigating why the currency changed and will fix and update Freddy in the thread; no Jira ticket yet.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796234861279)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#B4533C",
+      "summary": "Waymo needs a single scheduling date per location, so the second date space should be removed from their order Jotform.",
+      "statusCls": "badge-todo",
+      "status": "Ticket open",
+      "date": "12/1",
+      "jiraKey": "COP-2184",
+      "note": "Troy confirmed the understanding; COP-2184 is To Do and Ricardo owns the Jotform change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796162255072)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    }
   ]
 }
