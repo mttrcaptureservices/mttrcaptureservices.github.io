@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T07:15:00-08:00",
+  "lastUpdated": "2026-12-02T16:13:09.564Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -11,7 +11,9 @@
       "date": "11/30",
       "note": "Ingester access was handled; Ricardo asked Adjet Kodia (owner of the template) to grant Freddy editor access - Adjet owes the next action.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796072247481",
-      "reactions": ["👀"],
+      "reactions": [
+        "👀"
+      ],
       "reactionsUnread": false
     },
     {
@@ -25,8 +27,11 @@
       "jiraKey": "COP-2184",
       "note": "COP-2184 is in the queue, Not Prioritized and To Do; Ricardo owes the Jotform change.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796162255072",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-02"
     },
     {
       "author": "Gisele Tan",
@@ -38,8 +43,11 @@
       "date": "12/1",
       "note": "Gisele is deleting duplicate records; follow-up question on which Courchevel job ID to keep (…029 vs …374) was typed but is stuck at 'Sending...' because Teams needs re-sign-in - Gisele owes the answer once it posts.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796181634979",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-02"
     }
   ]
 }
