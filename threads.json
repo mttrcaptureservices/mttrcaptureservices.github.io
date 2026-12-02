@@ -1,71 +1,9 @@
 {
-  "lastUpdated": "2026-12-02T18:13:33.950Z",
+  "lastUpdated": "2026-12-02T15:00:00Z",
   "threads": [
-    {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#0F9D8A",
-      "summary": "Needs access to the new AT job ingester and edit access to the AT Bulk Importer - Capture Data - Official.xlsx; has three bulk orders waiting to ingest.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting team",
-      "date": "11/30",
-      "note": "Ricardo asked Adjet on 12/1 1:54 PM to open template access for the Capture Services team; Freddy still needs editor access to the AT Bulk Importer file.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796072247481",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "owner": "Adjet",
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "author": "Troy Lowry",
-      "initials": "TL",
-      "color": "#C2410C",
-      "summary": "Waymo signed a large contract and needs only one scheduling date field per location on their order Jotform; asks to remove the second date space.",
-      "statusCls": "badge-todo",
-      "status": "Jira filed - To Do",
-      "date": "12/1",
-      "jiraKey": "COP-2184",
-      "note": "COP-2184 is in the queue, Not Prioritized and To Do; Ricardo owes the Jotform change.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796162255072",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-02",
-      "owner": "Ricardo"
-    },
-    {
-      "author": "Gisele Tan",
-      "initials": "GT",
-      "color": "#7C3AED",
-      "summary": "Booking Form submission for Groupe Barriere - Hotel Fouquet did not reach Airtable; cause was a missing price type on the new client record, now fixed.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting team",
-      "date": "12/1",
-      "note": "Gisele explained 12/2 12:55 AM that she made a dummy Courchevel record; the follow-up asking which duplicate job to remove failed to send at 10:06 AM and is not in the thread. Owner Ricardo.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796181634979",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-02",
-      "owner": "Ricardo"
-    },
-    {
-      "author": "Caitlin Suh",
-      "initials": "CS",
-      "color": "#8E6BD7",
-      "summary": "Job with a parent record but no child line items; unit 908 was missing.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting fix",
-      "date": "12/1",
-      "jiraKey": "COP-2183",
-      "note": "Missing unit recovered and the job request re-sent 12/1 11:21 PM; COP-2183 (UDR shot-list editor deleting the only child) is still To Do, so it stays tracked.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796160148726?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796160148726&createdTime=1796160148726",
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-02"
-    }
+    {"author": "Stephenie Yong", "initials": "SY", "color": "#0E7C86", "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.", "statusCls": "badge-waiting", "status": "Awaiting team input", "date": "11/25", "jiraKey": "COP-2181", "note": "Ricardo asked Kailyn Jelniker (11/30) whether to remove the language; Gisele Tan says other regions may use it. Kailyn owes a decision.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'Request to remove NOTE: Photography Services', 11/25)", "reactions": ["👀", "❓"], "reactionsUnread": false},
+    {"author": "Freddy Arias", "initials": "FA", "color": "#6B4FBB", "summary": "Needs access to the new AT job ingester and edit access to the AT Bulk Importer Excel to ingest three bulk orders.", "statusCls": "badge-waiting", "status": "Waiting on teammate", "date": "11/30", "note": "Ricardo asked Adjet Kodia (12/1) to grant Freddy editor access to the AT Bulk Importer template; Adjet owes the next action.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'Grant access to new AT job ingester', 11/30)", "reactions": ["👀"], "reactionsUnread": false},
+    {"author": "Troy Lowry", "initials": "TL", "color": "#B4533C", "summary": "Waymo signed a large contract and needs a single scheduling date per location; asks to remove the second date field from their order Jotform.", "statusCls": "badge-todo", "status": "Jira queued", "date": "12/1", "jiraKey": "COP-2184", "note": "COP-2184 is open and in the queue (To Do, not prioritized); Ricardo owes the Jotform change.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'Waymo needs only 1 date for scheduling on the Jot Form', 12/1)", "reactions": ["👀"], "reactionsUnread": false},
+    {"author": "Gisele Tan", "initials": "GT", "color": "#C2185B", "summary": "Hotel Fouquet / Courchevel booking form submissions did not reach Airtable; the cause was a client record without a price type, now fixed. Duplicate Courchevel job records need cleanup.", "statusCls": "badge-waiting", "status": "Waiting on requester", "date": "12/1", "note": "Ricardo asked Gisele which of JOBID6719432384127438029 or JOBID6719918639014385374 is the duplicate to delete; Gisele owes the answer.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, 'Booking Form submission not received', 12/1)", "reactions": ["👀"], "reactionsUnread": false}
   ]
 }
