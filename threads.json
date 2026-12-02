@@ -1,10 +1,45 @@
 {
-  "lastUpdated": "2026-12-02T02:55:00Z",
+  "lastUpdated": "2026-12-02T07:15:00-08:00",
   "threads": [
-    {"author": "Stephenie Yong", "initials": "SY", "color": "#0E7C86", "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.", "statusCls": "badge-waiting", "status": "Awaiting team input", "date": "11/25", "jiraKey": "COP-2181", "note": "Ricardo asked Kailyn Jelniker (11/30) whether to approve removing the language; Kailyn owes the decision.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1795615001619)", "reactions": ["eyes-right (custom 👀)", "❓"], "reactionsUnread": false},
-    {"author": "Freddy Arias", "initials": "FA", "color": "#6B4FBB", "summary": "Needs access to the new AT job ingester and edit access to the AT Bulk Importer Excel; has three bulk orders waiting to ingest.", "statusCls": "badge-waiting", "status": "Waiting on teammate", "date": "11/30", "note": "Ricardo asked Adjet Kodia (12/1) to grant editor access to the Bulk Importer template; Adjet owes the next action.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796072247481)", "reactions": ["eyes-rmttp (custom 👀)"], "reactionsUnread": false},
-    {"author": "Don Fraser", "initials": "DF", "color": "#2E7D32", "summary": "Asks to move job JOBID6719658291219947635 (Midway TK-28630) from the legacy Spec Ops base to the Spec Ops 2.0 base.", "statusCls": "badge-todo", "status": "To do", "date": "12/1", "note": "Don confirmed the paraphrase; a teammate must recreate the job in 2.0 and retire the two legacy Pending records. No Jira ticket yet (Jira tools were unavailable this run).", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796157209705)", "reactions": ["eyes-rmttp (custom 👀)"], "reactionsUnread": false},
-    {"author": "Troy Lowry", "initials": "TL", "color": "#B4533C", "summary": "Waymo signed a large contract and needs only one scheduling date space per location on their order Jotform; asks to remove the second date field.", "statusCls": "badge-todo", "status": "Ticket queued", "date": "12/1", "jiraKey": "COP-2184", "note": "COP-2184 is assigned to Ricardo and in the queue; Ricardo owes the Jotform change.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796162255072)", "reactions": ["eyes-rmttp (custom 👀)"], "reactionsUnread": false},
-    {"author": "Caitlin Suh", "initials": "CS", "color": "#C2185B", "summary": "JOBID6719565473227080264 has no child record, though two line items existed when automations were first triggered.", "statusCls": "badge-investigating", "status": "Investigating", "date": "12/1", "jiraKey": "COP-2183", "note": "Parent exists but both line items are gone with no square footage; Ricardo owes root cause. Caitlin was asked not to resubmit.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796160148726)", "reactions": ["eyes-right (custom 👀)"], "reactionsUnread": false}
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#0F9D8A",
+      "summary": "Needs access to the new AT job ingester and edit access to the AT Bulk Importer - Capture Data - Official.xlsx; has three bulk orders waiting to ingest.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting team",
+      "date": "11/30",
+      "note": "Ingester access was handled; Ricardo asked Adjet Kodia (owner of the template) to grant Freddy editor access - Adjet owes the next action.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796072247481",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#C2410C",
+      "summary": "Waymo signed a large contract and needs only one scheduling date field per location on their order Jotform; asks to remove the second date space.",
+      "statusCls": "badge-todo",
+      "status": "Jira filed - To Do",
+      "date": "12/1",
+      "jiraKey": "COP-2184",
+      "note": "COP-2184 is in the queue, Not Prioritized and To Do; Ricardo owes the Jotform change.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796162255072",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Gisele Tan",
+      "initials": "GT",
+      "color": "#7C3AED",
+      "summary": "Booking Form submission for Groupe Barriere - Hotel Fouquet did not reach Airtable; cause was a missing price type on the new client record, now fixed.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/1",
+      "note": "Gisele is deleting duplicate records; follow-up question on which Courchevel job ID to keep (…029 vs …374) was typed but is stuck at 'Sending...' because Teams needs re-sign-in - Gisele owes the answer once it posts.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796181634979",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    }
   ]
 }
