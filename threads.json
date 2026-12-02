@@ -1,9 +1,69 @@
 {
-  "lastUpdated": "2026-12-01T22:30:00Z",
+  "lastUpdated": "2026-12-02T00:13:33.226Z",
   "threads": [
-    {"author": "Caitlin Suh", "initials": "CS", "color": "#7A4FB5", "summary": "JOBID6719565473227080264 has no child record, though she remembers 2 line items being generated when automations were first triggered.", "statusCls": "badge-investigating", "status": "Investigating", "date": "12/1", "note": "Caitlin confirmed the paraphrase at 2:45 PM; Ricardo/Snehal need to find what happened to the 2 line items. No Jira yet.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796160148726)", "reactions": ["eyes-right (custom 👀)"], "reactionsUnread": false},
-    {"author": "Don Fraser", "initials": "DF", "color": "#2E7D5B", "summary": "Asks to move job JOBID6719658291219947635 (Midway TK-28630) from the legacy Spec Ops base to the 2.0 Spec Ops base.", "statusCls": "badge-todo", "status": "Awaiting team", "date": "12/1", "note": "Don confirmed scope at 1:44 PM; a teammate must recreate it in 2.0 and retire the two legacy Pending records. No Jira yet.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796157209705)", "reactions": ["eyes-right (custom 👀)"], "reactionsUnread": false},
-    {"author": "Freddy Arias", "initials": "FA", "color": "#C2762E", "summary": "Needs access to the new AT job ingester and edit access to the AT Bulk Importer Excel; has three bulk orders waiting.", "statusCls": "badge-waiting", "status": "Waiting on team", "date": "11/30", "note": "Ricardo asked Adjet Kodia at 1:54 PM to open editor access on the template; Adjet owes the next action.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796072247481)", "reactions": ["eyes-right (custom 👀)"], "reactionsUnread": false},
-    {"author": "Troy Lowry", "initials": "TL", "color": "#B4533C", "summary": "Waymo signed a large contract and needs only one scheduling-date field per location on their Jotform; asks to remove the extra date space.", "statusCls": "badge-todo", "status": "Needs response", "date": "12/1", "note": "Has 👀 but no reply or ticket yet; Ricardo/team owe an acknowledgment and the Jotform edit.", "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796162255072)", "reactions": ["eyes-right (custom 👀)"], "reactionsUnread": false}
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#7A4FB5",
+      "summary": "JOBID6719565473227080264 has no child record, though she remembers 2 line items being generated when automations were first triggered.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/1",
+      "note": "Caitlin confirmed at 2:45 PM that the parent has no child record. Parent 113057 reads 0 sq ft with Children Submitted 1. Ricardo is investigating the lost line items.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796160148726)",
+      "reactions": [
+        "eyes-right (custom 👀)"
+      ],
+      "reactionsUnread": false,
+      "owner": "Ricardo",
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "author": "Don Fraser",
+      "initials": "DF",
+      "color": "#2E7D5B",
+      "summary": "Asks to move job JOBID6719658291219947635 (Midway TK-28630) from the legacy Spec Ops base to the 2.0 Spec Ops base.",
+      "statusCls": "badge-todo",
+      "status": "Awaiting team",
+      "date": "12/1",
+      "note": "Don confirmed scope at 1:44 PM; a teammate must recreate it in 2.0 and retire the two legacy Pending records. No Jira yet.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796157209705)",
+      "reactions": [
+        "eyes-right (custom 👀)"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#C2762E",
+      "summary": "Needs access to the new AT job ingester and edit access to the AT Bulk Importer Excel; has three bulk orders waiting.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on team",
+      "date": "11/30",
+      "note": "Ricardo asked Adjet Kodia at 1:54 PM to open editor access on the template; Adjet owes the next action.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796072247481)",
+      "reactions": [
+        "eyes-right (custom 👀)"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#B4533C",
+      "summary": "Waymo signed a large contract and needs only one scheduling-date field per location on their Jotform; asks to remove the extra date space.",
+      "statusCls": "badge-todo",
+      "status": "Needs response",
+      "date": "12/1",
+      "note": "Has 👀 but no reply or ticket yet; Ricardo/team owe an acknowledgment and the Jotform edit.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796162255072)",
+      "reactions": [
+        "eyes-right (custom 👀)"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-01",
+      "owner": "Ricardo"
+    }
   ]
 }
