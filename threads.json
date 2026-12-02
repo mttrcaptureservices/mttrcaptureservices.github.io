@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T16:13:09.564Z",
+  "lastUpdated": "2026-12-02T18:13:33.950Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -9,12 +9,14 @@
       "statusCls": "badge-waiting",
       "status": "Awaiting team",
       "date": "11/30",
-      "note": "Ingester access was handled; Ricardo asked Adjet Kodia (owner of the template) to grant Freddy editor access - Adjet owes the next action.",
+      "note": "Ricardo asked Adjet on 12/1 1:54 PM to open template access for the Capture Services team; Freddy still needs editor access to the AT Bulk Importer file.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796072247481",
       "reactions": [
         "👀"
       ],
-      "reactionsUnread": false
+      "reactionsUnread": false,
+      "owner": "Adjet",
+      "lastVerified": "2026-12-02"
     },
     {
       "author": "Troy Lowry",
@@ -31,7 +33,8 @@
         "👀"
       ],
       "reactionsUnread": false,
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "owner": "Ricardo"
     },
     {
       "author": "Gisele Tan",
@@ -39,14 +42,29 @@
       "color": "#7C3AED",
       "summary": "Booking Form submission for Groupe Barriere - Hotel Fouquet did not reach Airtable; cause was a missing price type on the new client record, now fixed.",
       "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
+      "status": "Awaiting team",
       "date": "12/1",
-      "note": "Gisele is deleting duplicate records; follow-up question on which Courchevel job ID to keep (…029 vs …374) was typed but is stuck at 'Sending...' because Teams needs re-sign-in - Gisele owes the answer once it posts.",
+      "note": "Gisele explained 12/2 12:55 AM that she made a dummy Courchevel record; the follow-up asking which duplicate job to remove failed to send at 10:06 AM and is not in the thread. Owner Ricardo.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796181634979",
       "reactions": [
         "👀"
       ],
       "reactionsUnread": false,
+      "lastVerified": "2026-12-02",
+      "owner": "Ricardo"
+    },
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#8E6BD7",
+      "summary": "Job with a parent record but no child line items; unit 908 was missing.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting fix",
+      "date": "12/1",
+      "jiraKey": "COP-2183",
+      "note": "Missing unit recovered and the job request re-sent 12/1 11:21 PM; COP-2183 (UDR shot-list editor deleting the only child) is still To Do, so it stays tracked.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796160148726?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796160148726&createdTime=1796160148726",
+      "owner": "Ricardo",
       "lastVerified": "2026-12-02"
     }
   ]
