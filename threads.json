@@ -1,22 +1,23 @@
 {
-  "lastUpdated": "2026-12-02T00:13:33.226Z",
+  "lastUpdated": "2026-12-02T02:34:02.534Z",
   "threads": [
     {
       "author": "Caitlin Suh",
       "initials": "CS",
       "color": "#7A4FB5",
       "summary": "JOBID6719565473227080264 has no child record, though she remembers 2 line items being generated when automations were first triggered.",
-      "statusCls": "badge-investigating",
-      "status": "Investigating",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting fix",
       "date": "12/1",
-      "note": "Caitlin confirmed at 2:45 PM that the parent has no child record. Parent 113057 reads 0 sq ft with Children Submitted 1. Ricardo is investigating the lost line items.",
+      "note": "Parent exists with no child line items and no square footage; COP-2183 filed. Ricardo to investigate; requester asked to hold off resubmitting.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796160148726)",
       "reactions": [
         "eyes-right (custom 👀)"
       ],
       "reactionsUnread": false,
       "owner": "Ricardo",
-      "lastVerified": "2026-12-01"
+      "lastVerified": "2026-12-01",
+      "jiraKey": "COP-2183"
     },
     {
       "author": "Don Fraser",
@@ -31,7 +32,8 @@
       "reactions": [
         "eyes-right (custom 👀)"
       ],
-      "reactionsUnread": false
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-01"
     },
     {
       "author": "Freddy Arias",
@@ -53,17 +55,18 @@
       "initials": "TL",
       "color": "#B4533C",
       "summary": "Waymo signed a large contract and needs only one scheduling-date field per location on their Jotform; asks to remove the extra date space.",
-      "statusCls": "badge-todo",
-      "status": "Needs response",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting fix",
       "date": "12/1",
-      "note": "Has 👀 but no reply or ticket yet; Ricardo/team owe an acknowledgment and the Jotform edit.",
+      "note": "Waymo wants a single scheduling date on the order Jotform; COP-2184 filed and assigned to Ricardo.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, message id 1796162255072)",
       "reactions": [
         "eyes-right (custom 👀)"
       ],
       "reactionsUnread": false,
       "lastVerified": "2026-12-01",
-      "owner": "Ricardo"
+      "owner": "Ricardo",
+      "jiraKey": "COP-2184"
     }
   ]
 }
