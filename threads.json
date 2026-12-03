@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T15:30:00Z",
+  "lastUpdated": "2026-12-03T17:13:33.151Z",
   "threads": [
     {
       "author": "Troy Lowry",
@@ -12,8 +12,11 @@
       "jiraKey": "COP-2184",
       "note": "Troy confirmed the paraphrase; COP-2184 is in To Do and Ricardo/the team owes the Jotform change.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796162255072",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-03"
     },
     {
       "author": "Ruby O'Connor",
@@ -26,8 +29,12 @@
       "jiraKey": "COP-2185",
       "note": "COP-2185 is open and assigned to Ricardo; Ruby was asked to hold off resubmitting, so the next action is on the team.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796299996165",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-03",
+      "owner": "Ricardo"
     }
   ]
 }
