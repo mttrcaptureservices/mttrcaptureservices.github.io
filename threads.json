@@ -1,1 +1,56 @@
-{"lastUpdated":"2026-12-02T23:12:00Z","threads":[{"author":"Stephenie Yong","initials":"SY","color":"#0E7C86","summary":"Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.","statusCls":"badge-waiting","status":"Awaiting team input","date":"11/25","jiraKey":"COP-2181","note":"Ricardo asked Kailyn Jelniker on 11/30 whether to approve removing the language; Kailyn owes the decision (Gisele Tan says other regions may use the note).","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1795615001619","reactions":["👀","❓"],"reactionsUnread":false},{"author":"Gisele Tan","initials":"GT","color":"#7B5EA7","summary":"Booking form submissions for Groupe Barrière - Hotel Fouquet never reached Airtable; cause was a missing price type on the dummy client record.","statusCls":"badge-waiting","status":"Waiting on requester","date":"12/1","note":"Ricardo asked Gisele which Courchevel job is the duplicate to delete (JOBID6719432384127438029 vs JOBID6719918639014385374); Gisele owes the answer.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796181634979","reactions":["👀"],"reactionsUnread":false},{"author":"Troy Lowry","initials":"TL","color":"#B4533C","summary":"Waymo needs a single scheduling date per location, so asks to remove the second scheduling date space from their order Jotform.","statusCls":"badge-investigating","status":"Investigating","date":"12/1","jiraKey":"COP-2184","note":"Troy confirmed the change on 12/2; the Jotform edit is queued in COP-2184 and owed by Ricardo.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796162255072","reactions":["👀"],"reactionsUnread":false}]}
+{
+  "lastUpdated": "2026-12-03T04:07:47.519Z",
+  "threads": [
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#0E7C86",
+      "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting team input",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Ricardo asked Kailyn Jelniker on 11/30 whether to approve removing the language; Kailyn owes the decision (Gisele Tan says other regions may use the note).",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1795615001619",
+      "reactions": [
+        "👀",
+        "❓"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Gisele Tan",
+      "initials": "GT",
+      "color": "#7B5EA7",
+      "summary": "Booking form submissions for Groupe Barrière - Hotel Fouquet never reached Airtable; cause was a missing price type on the dummy client record.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/1",
+      "note": "Ricardo asked Gisele which Courchevel job is the duplicate to delete (JOBID6719432384127438029 vs JOBID6719918639014385374); Gisele owes the answer.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796181634979",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Gisele",
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#B4533C",
+      "summary": "Waymo needs a single scheduling date per location, so asks to remove the second scheduling date space from their order Jotform.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/1",
+      "jiraKey": "COP-2184",
+      "note": "Troy confirmed the change on 12/2; the Jotform edit is queued in COP-2184 and owed by Ricardo.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796162255072",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-02"
+    }
+  ]
+}
