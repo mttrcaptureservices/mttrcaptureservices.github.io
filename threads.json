@@ -1,19 +1,37 @@
 {
-  "lastUpdated": "2026-12-03T21:00:00Z",
+  "lastUpdated": "2026-12-03T23:09:08.292Z",
   "threads": [
     {
       "author": "Troy Lowry",
       "initials": "TL",
       "color": "#B4533C",
       "summary": "Asks to hard-code Rene Martinelli's Chewy email (rmartinell@chewy.com) into all Chewy job submissions going forward.",
-      "statusCls": "badge-todo",
-      "status": "Jira queued",
+      "statusCls": "badge-fix-deployed",
+      "status": "Fix confirmed",
       "date": "12/3",
       "jiraKey": "COP-2187",
-      "note": "Troy acknowledged; COP-2187 is To Do and assigned to Ricardo, who owes the Chewy submission change.",
+      "note": "Ricardo marked the request complete 11:52 AM and Troy thanked him; COP-2187 still To Do with Snehal, so it likely just needs closing.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/3 11:38 AM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Snehal",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#0F6CBD",
+      "summary": "Asked whether about 32 Upperline Health (2) confirmation emails can go out without the MP Client or Job ID shown, and whether setting Send CT Email to Sent sends them as previewed.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting confirmation",
+      "date": "12/3",
+      "jiraKey": "COP-2186",
+      "note": "Answered 1:38 PM that Sent CT Email sends as previewed; Freddy to proceed and confirm. COP-2186 (temporary workaround) still To Do with Ricardo.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796320362966?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796320362966&createdTime=1796320362966",
+      "owner": "Freddy",
+      "lastVerified": "2026-12-03"
     }
   ]
 }
