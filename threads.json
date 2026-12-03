@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T16:00:00Z",
+  "lastUpdated": "2026-12-03T16:13:46.268Z",
   "threads": [
     {
       "author": "Troy Lowry",
@@ -12,8 +12,12 @@
       "jiraKey": "COP-2184",
       "note": "Troy confirmed the understanding; COP-2184 is To Do and assigned to Ricardo, who owes the Jotform change.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/1 1:57 PM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Ricardo",
+      "lastVerified": "2026-12-03"
     },
     {
       "author": "Ruby O'Connor",
@@ -26,8 +30,12 @@
       "jiraKey": "COP-2185",
       "note": "Record 113483 has no CT short link so dispatch stalled; COP-2185 assigned to Ricardo, who owes the fix. Requester asked to hold off resubmitting.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/3 4:13 AM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Ricardo",
+      "lastVerified": "2026-12-03"
     }
   ]
 }
