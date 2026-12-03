@@ -1,37 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T15:24:02.245Z",
+  "lastUpdated": "2026-12-03T16:00:00Z",
   "threads": [
-    {
-      "author": "Ruby O'Connor",
-      "initials": "RO",
-      "color": "#7B61FF",
-      "summary": "New Livit AG (3) job for Bern did not send its CT job request email; she submitted twice.",
-      "statusCls": "badge-todo",
-      "status": "Awaiting fix",
-      "date": "12/3",
-      "jiraKey": "COP-2185",
-      "note": "Record 113483 has no CT short link while neighbouring Livit jobs dispatched; Ricardo owns the fix.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796299996165?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796299996165&createdTime=1796299996165",
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-03"
-    },
-    {
-      "author": "Stephenie Yong",
-      "initials": "SY",
-      "color": "#0E7C86",
-      "summary": "Asks to remove (or make conditional) the \"NOTE: Photography Services\" line on the confirmation email because techs are re-scanning or abandoning jobs that don't need photography.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting team input",
-      "date": "11/25",
-      "jiraKey": "COP-2181",
-      "note": "Ricardo asked Kailyn Jelniker (11/24 and again Monday) whether to approve removal; Gisele Tan says other regions may use the note. Kailyn owes a decision.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": [
-        "👀",
-        "❓"
-      ],
-      "reactionsUnread": false
-    },
     {
       "author": "Troy Lowry",
       "initials": "TL",
@@ -43,12 +12,22 @@
       "jiraKey": "COP-2184",
       "note": "Troy confirmed the understanding; COP-2184 is To Do and assigned to Ricardo, who owes the Jotform change.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/1 1:57 PM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-03"
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Ruby O'Connor",
+      "initials": "RO",
+      "color": "#2F6FB5",
+      "summary": "Livit job for Bern (JOBID6721030923617882204) request form submitted twice but the job request email was never sent.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/3",
+      "jiraKey": "COP-2185",
+      "note": "Record 113483 has no CT short link so dispatch stalled; COP-2185 assigned to Ricardo, who owes the fix. Requester asked to hold off resubmitting.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/3 4:13 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     }
   ]
 }
