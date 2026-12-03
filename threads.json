@@ -1,1 +1,33 @@
-{"lastUpdated":"2026-12-03T19:12:00Z","threads":[{"author":"Troy Lowry","initials":"TL","color":"#B4533C","summary":"Waymo needs a single scheduling date per location, so asks to remove the second date space from their order Jotform.","statusCls":"badge-todo","status":"Jira queued","date":"12/1","jiraKey":"COP-2184","note":"Troy confirmed the understanding; COP-2184 is To Do and assigned to Ricardo, who owes the Jotform change.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/1 1:57 PM)","reactions":["👀"],"reactionsUnread":false},{"author":"Freddy Arias","initials":"FA","color":"#7A4FB5","summary":"Needs about 32 Upperline Health (2) confirmation and reminder emails sent once with no MP client name, JOBID or Upperline mention, to treece@pacesetter-health.com and techs only.","statusCls":"badge-todo","status":"Jira queued","date":"12/3","jiraKey":"COP-2186","note":"COP-2186 is To Do and assigned to Ricardo, who owes the one-time email workaround; Freddy will send manually if infeasible.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/3 9:52 AM)","reactions":["👀"],"reactionsUnread":false}]}
+{
+  "lastUpdated": "2026-12-03T20:10:00Z",
+  "threads": [
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#7A4FB5",
+      "summary": "Upperline Health (2) is acquiring clinics; wants ~32 one-time confirmation and reminder emails sent without the MP client name or JOBID, to treece@pacesetter-health.com and the techs only.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/3",
+      "jiraKey": "COP-2186",
+      "note": "Freddy confirmed the scope; COP-2186 is assigned to Ricardo, who owes the one-time email send.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/3 9:52 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#B4533C",
+      "summary": "Asks to hard-code Rene Martinelli's Chewy email onto all Chewy job submissions going forward.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/3",
+      "jiraKey": "COP-2187",
+      "note": "COP-2187 is To Do and assigned to Ricardo, who owes the config change; may need to confirm with Troy which emails the address receives.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/3 11:38 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    }
+  ]
+}
