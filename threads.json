@@ -1,37 +1,19 @@
 {
-  "lastUpdated": "2026-12-03T21:16:19.112Z",
+  "lastUpdated": "2026-12-03T21:00:00Z",
   "threads": [
     {
       "author": "Troy Lowry",
       "initials": "TL",
       "color": "#B4533C",
-      "summary": "Asks to hard code Rene Martinelli (rmartinell@chewy.com) into all Chewy job submissions going forward.",
-      "statusCls": "badge-waiting",
-      "status": "Assigned to Snehal",
+      "summary": "Asks to hard-code Rene Martinelli's Chewy email (rmartinell@chewy.com) into all Chewy job submissions going forward.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
       "date": "12/3",
       "jiraKey": "COP-2187",
-      "note": "COP-2187 reassigned to Snehal (12:38 PM) who owes the Chewy submission change; Troy acknowledged the reply.",
+      "note": "Troy acknowledged; COP-2187 is To Do and assigned to Ricardo, who owes the Chewy submission change.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/3 11:38 AM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "owner": "Snehal",
-      "lastVerified": "2026-12-03"
-    },
-    {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#2E7D6B",
-      "summary": "Needs ~32 automated appointment confirmation/reminder emails for Upperline Health (2) sent without the MP client name or Job ID, to one hardcoded recipient.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting confirmation",
-      "date": "12/3",
-      "jiraKey": "COP-2186",
-      "note": "Snehal marked the email change complete at 12:37 PM; Freddy asked Snehal for a sample email before sending to the client at 12:52 PM.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796320362966?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796320362966&createdTime=1796320362966",
-      "owner": "Snehal",
-      "lastVerified": "2026-12-03"
+      "reactions": ["👀"],
+      "reactionsUnread": false
     }
   ]
 }
