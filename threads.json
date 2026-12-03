@@ -1,41 +1,33 @@
 {
-  "lastUpdated": "2026-12-03T16:13:46.268Z",
+  "lastUpdated": "2026-12-03T15:30:00Z",
   "threads": [
     {
       "author": "Troy Lowry",
       "initials": "TL",
-      "color": "#B4533C",
-      "summary": "Waymo needs a single scheduling date per location, so asks to remove the second date space from their order Jotform.",
+      "color": "#2563eb",
+      "summary": "Waymo signed a large contract and needs a single scheduling date per location, so Troy asked to remove the second scheduling-date field from the Waymo order Jotform.",
       "statusCls": "badge-todo",
-      "status": "Jira queued",
+      "status": "Jira open - queued",
       "date": "12/1",
       "jiraKey": "COP-2184",
-      "note": "Troy confirmed the understanding; COP-2184 is To Do and assigned to Ricardo, who owes the Jotform change.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/1 1:57 PM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-03"
+      "note": "Troy confirmed the paraphrase; COP-2184 is in To Do and Ricardo/the team owes the Jotform change.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796162255072",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     },
     {
       "author": "Ruby O'Connor",
       "initials": "RO",
-      "color": "#2F6FB5",
-      "summary": "Livit job for Bern (JOBID6721030923617882204) request form submitted twice but the job request email was never sent.",
+      "color": "#db2777",
+      "summary": "Livit job request email for JOBID6721030923617882204 (Bern) never sent even after submitting twice; the record has no CT short link.",
       "statusCls": "badge-investigating",
       "status": "Investigating",
       "date": "12/3",
       "jiraKey": "COP-2185",
-      "note": "Record 113483 has no CT short link so dispatch stalled; COP-2185 assigned to Ricardo, who owes the fix. Requester asked to hold off resubmitting.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/3 4:13 AM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-03"
+      "note": "COP-2185 is open and assigned to Ricardo; Ruby was asked to hold off resubmitting, so the next action is on the team.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796299996165",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     }
   ]
 }
