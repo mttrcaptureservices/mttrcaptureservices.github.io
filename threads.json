@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T09:00:00Z",
+  "lastUpdated": "2026-12-04T15:00:00Z",
   "threads": [
     {
       "author": "Troy Lowry",
       "initials": "TL",
       "color": "#B4533C",
-      "summary": "Asks to hard code Rene Martinelli's Chewy email address onto all Chewy job submissions going forward.",
+      "summary": "Asks to hard-code Rene Martinelli's Chewy email address onto all Chewy job submissions going forward.",
       "statusCls": "badge-todo",
       "status": "Jira queued",
       "date": "12/3",
       "jiraKey": "COP-2187",
-      "note": "COP-2187 is To Do and assigned to Ricardo; Ricardo asked Snehal Meled to confirm once the change is complete, so Snehal/Ricardo owe the next action.",
+      "note": "COP-2187 is To Do and assigned to Ricardo; Snehal Meled was asked to confirm when the change is complete.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/3 11:38 AM)",
       "reactions": ["👀"],
       "reactionsUnread": false
