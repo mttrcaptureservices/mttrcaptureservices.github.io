@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T15:50:00Z",
+  "lastUpdated": "2026-12-04T09:00:00-08:00",
   "threads": [
     {
       "author": "Troy Lowry",
@@ -10,22 +10,9 @@
       "status": "Jira queued",
       "date": "12/3",
       "jiraKey": "COP-2187",
-      "note": "COP-2187 is To Do and assigned to Ricardo; Snehal was asked to confirm when the change is done.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/3 11:38 AM, message id 1796326728896)",
+      "note": "COP-2187 is To Do and assigned to Ricardo; Snehal Meled was asked to confirm when the change is completed.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/3 11:38 AM)",
       "reactions": ["👀"],
-      "reactionsUnread": false
-    },
-    {
-      "author": "Stephenie Yong",
-      "initials": "SY",
-      "color": "#7A5BA6",
-      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting approval",
-      "date": "11/25",
-      "note": "Ricardo asked Kailyn Jelniker (12/1) to approve removing the language; no reply yet, so Kailyn owes the decision.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM, message id 1795615001619)",
-      "reactions": ["eyes-right (custom)", "❓"],
       "reactionsUnread": false
     }
   ]
