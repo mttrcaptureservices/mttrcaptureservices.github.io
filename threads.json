@@ -1,38 +1,18 @@
 {
-  "lastUpdated": "2026-12-04T02:12:52.808Z",
+  "lastUpdated": "2026-12-03T21:00:00Z",
   "threads": [
     {
       "author": "Troy Lowry",
       "initials": "TL",
       "color": "#B4533C",
-      "summary": "Asks to hard-code Rene Martinelli's Chewy email address onto all Chewy job submissions going forward.",
+      "summary": "Wants Rene Martinelli's Chewy email (rmartinell@chewy.com) automatically added to all Chewy job submissions going forward.",
       "statusCls": "badge-todo",
       "status": "Jira queued",
       "date": "12/3",
       "jiraKey": "COP-2187",
-      "note": "COP-2187 is To Do and assigned to Ricardo, who owes the Chewy submission change; Troy acknowledged.",
+      "note": "COP-2187 is To Do and assigned to Snehal Meled, who owes the Chewy recipient change; Troy already acknowledged.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/3 11:38 AM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "owner": "Snehal",
-      "lastVerified": "2026-12-03"
-    },
-    {
-      "author": "Stephenie Yong",
-      "initials": "SY",
-      "color": "#7A4FA3",
-      "summary": "Asks to remove the 'NOTE: Photography Services' language from the confirmation email because it has confused techs on internal-use scans.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting approval",
-      "date": "11/25",
-      "note": "Ricardo asked Kailyn Jelniker (12/1) to approve removing the language; Kailyn owes the decision, then Ricardo makes the change.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": [
-        "eyes-rightmttp (custom)",
-        "❓"
-      ],
+      "reactions": ["👀"],
       "reactionsUnread": false
     }
   ]
