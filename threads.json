@@ -1,18 +1,4 @@
 {
   "lastUpdated": "2026-12-07T12:00:00-08:00",
-  "threads": [
-    {
-      "author": "Stephenie Yong",
-      "initials": "SY",
-      "color": "#8E6BBF",
-      "summary": "Asks to remove the \"NOTE: Photography Services\" text from the confirmation email because techs are misreading it and rescanning or abandoning scans.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting approval",
-      "date": "11/25",
-      "note": "Ricardo asked Kailyn Jelniker whether to approve removing the language; Kailyn owes the decision.",
-      "url": "https://teams.cloud.microsoft/",
-      "reactions": ["👀", "❓"],
-      "reactionsUnread": false
-    }
-  ]
+  "threads": []
 }
