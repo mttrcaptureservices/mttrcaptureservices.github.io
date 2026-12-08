@@ -1,16 +1,17 @@
 {
-  "lastUpdated": "2026-12-08T04:50:00Z",
+  "lastUpdated": "2026-12-08T16:10:00Z",
   "threads": [
     {
-      "author": "Oriana Ooi",
-      "initials": "OO",
+      "author": "Stephenie Yong",
+      "initials": "SY",
       "color": "#7B4FB5",
-      "summary": "Cannot create a CT payment adjustment line under GSB View Only - ALL Jobs for JOBID6719918639014385374 because the client has no subscription yet and the job can't be marked Completed; asks whether the line needs Completed status or if there is another way to pay the CT while the job is Scheduled.",
-      "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
-      "date": "12/7",
-      "note": "Ricardo asked whether she is adding the line directly in the View Only table or from elsewhere; Oriana owes the next reply.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Oriana Ooi 12/7 6:25 PM, message id 1796696756016)",
+      "summary": "Bulk upload on Airtable now asks for access when she clicks the 'Airtable form' link; the direct CSV upload option she had before is missing.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/8",
+      "jiraKey": "COP-2190",
+      "note": "Stephenie answered which link she clicked; COP-2190 is To Do and assigned to Ricardo, who owes the fix to the bulk upload form access.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 12/8 6:56 AM)",
       "reactions": ["👀"],
       "reactionsUnread": false
     }
