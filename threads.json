@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T16:10:00Z",
+  "lastUpdated": "2026-12-08T16:29:20.845Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -12,8 +12,12 @@
       "jiraKey": "COP-2190",
       "note": "Stephenie answered which link she clicked; COP-2190 is To Do and assigned to Ricardo, who owes the fix to the bulk upload form access.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 12/8 6:56 AM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-08",
+      "owner": "Ricardo"
     }
   ]
 }
