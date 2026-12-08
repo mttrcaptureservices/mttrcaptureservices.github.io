@@ -1,17 +1,18 @@
 {
-"lastUpdated": "2026-12-08T22:10:00Z",  "threads": [
+  "lastUpdated": "2026-12-08T20:00:00Z",
+  "threads": [
     {
       "author": "Freddy Arias",
       "initials": "FA",
-      "color": "#2E7D6B",
-      "summary": "Upperline Health (2) should revert to normal scheduling emails for new jobs, but the Pacesetter batch (UPPERHEALTHPACESETTERDEC251) must never show Upperline Health in any email, including the delivery email title and the JOBID.",
+      "color": "#7A4FB5",
+      "summary": "Pacesetter batch UPPERHEALTHPACESETTERDEC251: Upperline Health (2) must not appear in any email (incl. delivery email title and JOBID), while other Upperline jobs return to normal scheduling.",
       "statusCls": "badge-waiting",
       "status": "Waiting on requester",
       "date": "12/8",
       "jiraKey": "COP-2186",
-      "note": "Clark asked Freddy whether the delivery email title should show just the project name; Freddy owes the answer, then Ricardo scopes the Pacesetter-only override and the revert for other jobs.",
-"url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796759791298?parentMessageId=1796759791298",      "reactions": ["👀"],
-    
+      "note": "Clark asked whether the delivery email title should show just the project name; Freddy owes the answer, then Ricardo owes the email/JOBID change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)",
+      "reactions": ["👀"],
       "reactionsUnread": false
     }
   ]
