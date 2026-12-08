@@ -1,4 +1,18 @@
 {
-  "lastUpdated": "2026-12-07T12:00:00-08:00",
-  "threads": []
+  "lastUpdated": "2026-12-08T04:32:58.631Z",
+  "threads": [
+    {
+      "author": "Oriana Ooi",
+      "initials": "OO",
+      "color": "#7B5EA7",
+      "summary": "Asks whether a CT payment adjustment line can be created under GSB View Only - ALL Jobs for a Scheduled job (client has no subscription yet, so the job cannot be completed) so the CT can be paid.",
+      "statusCls": "badge-todo",
+      "status": "Awaiting decision",
+      "date": "12/7",
+      "note": "Posted 6:25 PM after hours and addressed to Ricardo; no reply sent yet, needs his answer on adjustment lines for non-Complete jobs.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796696756016?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796696756016&createdTime=1796696756016",
+      "owner": "Ricardo",
+      "lastVerified": "2026-12-07"
+    }
+  ]
 }
