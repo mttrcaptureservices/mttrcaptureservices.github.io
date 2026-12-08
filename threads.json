@@ -1,23 +1,4 @@
 {
-  "lastUpdated": "2026-12-08T16:29:20.845Z",
-  "threads": [
-    {
-      "author": "Stephenie Yong",
-      "initials": "SY",
-      "color": "#7B4FB5",
-      "summary": "Bulk upload on Airtable now asks for access when she clicks the 'Airtable form' link; the direct CSV upload option she had before is missing.",
-      "statusCls": "badge-todo",
-      "status": "Jira queued",
-      "date": "12/8",
-      "jiraKey": "COP-2190",
-      "note": "Stephenie answered which link she clicked; COP-2190 is To Do and assigned to Ricardo, who owes the fix to the bulk upload form access.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 12/8 6:56 AM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-08",
-      "owner": "Ricardo"
-    }
-  ]
+  "lastUpdated": "2026-12-08T09:00:00-08:00",
+  "threads": []
 }
