@@ -1,6 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T13:10:00-08:00",
-  "threads": [
+"lastUpdated": "2026-12-08T22:10:00Z",  "threads": [
     {
       "author": "Freddy Arias",
       "initials": "FA",
@@ -11,8 +10,8 @@
       "date": "12/8",
       "jiraKey": "COP-2186",
       "note": "Clark asked Freddy whether the delivery email title should show just the project name; Freddy owes the answer, then Ricardo scopes the Pacesetter-only override and the revert for other jobs.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support channel, message id 1796759791298)",
-      "reactions": ["👀"],
+"url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796759791298?parentMessageId=1796759791298",      "reactions": ["👀"],
+    
       "reactionsUnread": false
     }
   ]
