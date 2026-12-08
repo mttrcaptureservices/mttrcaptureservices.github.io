@@ -1,4 +1,32 @@
 {
-  "lastUpdated": "2026-12-08T19:06:34Z",
-  "threads": []
+  "lastUpdated": "2026-12-08T20:10:00Z",
+  "threads": [
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#5B8C5A",
+      "summary": "Wants Upperline Health (2) switched back to normal scheduling emails (with JOBIDs) now that the Pacesetter batch is scheduled, without impacting last week's bulk ingest. JOBID6724885197581349673 was auto-sent to treece@pacesetter-health.com, not the requester.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/8",
+      "jiraKey": "COP-2186",
+      "note": "Added as a comment with resolution prompt on open COP-2186 (To Do, assigned to Ricardo); Ricardo owes scoping the override to the Pacesetter batch only and checking the misdirected email.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#8A5BB5",
+      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because techs got confused and rescanned or abandoned scans on jobs where it does not apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "note": "Ricardo asked Kailyn Jelniker on 11/30 to approve removing the language; Kailyn owes the decision (other regions may use this note).",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": ["eyes-rightmttp (custom, eyes)", "❓"],
+      "reactionsUnread": false
+    }
+  ]
 }
