@@ -1,23 +1,32 @@
 {
-  "lastUpdated": "2026-12-09T19:13:24.243Z",
+  "lastUpdated": "2026-12-09T17:45:00Z",
   "threads": [
     {
       "author": "Freddy Arias",
       "initials": "FA",
-      "color": "#7A4FB5",
-      "summary": "Upperline Health (2) should return to normal scheduling, but jobs in the Pacesetter batch UPPERHEALTHPACESETTERDEC251 must not show Upperline Health in any email subject or JOBID, including the delivery email.",
+      "color": "#2E8B57",
+      "summary": "Wants Upperline Health (2) back to normal scheduling for new jobs, and Upperline Health / JOBID excluded from all emails (incl. delivery email title) for the Pacesetter batch UPPERHEALTHPACESETTERDEC251.",
       "statusCls": "badge-waiting",
       "status": "Waiting on requester",
       "date": "12/8",
       "jiraKey": "COP-2186",
-      "note": "Clark asked whether the delivery email title should show just the project name; Freddy owes the answer.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM, message id 1796759791298)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-09",
-      "owner": "Freddy"
+      "note": "Clark asked whether the delivery email title should show just the project name; Freddy owes the answer, then Ricardo implements on COP-2186.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#8E44AD",
+      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it is confusing techs on scans where it doesn't apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "note": "Ricardo asked Kailyn Jelniker (11/30) to approve removing the language; Kailyn owes the decision, then the email template change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": ["eyes-right (custom)", "❓"],
+      "reactionsUnread": false
     }
   ]
 }
