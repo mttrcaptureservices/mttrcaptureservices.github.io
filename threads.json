@@ -1,23 +1,19 @@
 {
-  "lastUpdated": "2026-12-09T01:28:18.486Z",
+  "lastUpdated": "2026-12-09T12:00:00Z",
   "threads": [
     {
       "author": "Freddy Arias",
       "initials": "FA",
       "color": "#2E86AB",
-      "summary": "Wants Upperline Health (2) removed from all emails (delivery title, JOBID) for the Pacesetter batch UPPERHEALTHPACESETTERDEC251, with other Upperline jobs returning to normal scheduling.",
+      "summary": "Wants Upperline Health (2) returned to normal scheduling for new jobs, and the Pacesetter batch UPPERHEALTHPACESETTERDEC251 must not show 'Upperline Health' in confirmation, reminder or delivery emails or in the JOBID.",
       "statusCls": "badge-waiting",
       "status": "Waiting on requester",
       "date": "12/8",
       "jiraKey": "COP-2186",
-      "note": "Ricardo asked whether delivery email titles should show just the project name; Freddy owes the answer.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796759791298",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-08",
-      "owner": "Freddy"
+      "note": "Clarifying question asked 12/8 about the delivery email title; Freddy owes the next reply.",
+      "url": "https://teams.microsoft.com/l/message/19:75b41081030b408e9384f7d1800ef4c9@thread.tacv2/1796759791298",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     }
   ]
 }
