@@ -1,23 +1,32 @@
 {
-  "lastUpdated": "2026-12-08T23:13:21.850Z",
+  "lastUpdated": "2026-12-09T00:06:56Z",
   "threads": [
     {
       "author": "Freddy Arias",
       "initials": "FA",
-      "color": "#7A4FB5",
-      "summary": "Pacesetter batch UPPERHEALTHPACESETTERDEC251: Upperline Health (2) must not appear in any email (incl. delivery email title and JOBID), while other Upperline jobs return to normal scheduling.",
+      "color": "#2E86AB",
+      "summary": "Wants Upperline Health (2) removed from all emails (delivery title, JOBID) for the Pacesetter batch UPPERHEALTHPACESETTERDEC251, with other Upperline jobs returning to normal scheduling.",
       "statusCls": "badge-waiting",
       "status": "Waiting on requester",
       "date": "12/8",
       "jiraKey": "COP-2186",
-      "note": "Clark asked whether the delivery email title should show just the project name; Freddy owes the answer, then Ricardo owes the email/JOBID change.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-08",
-      "owner": "Freddy"
+      "note": "Ricardo asked whether delivery email titles should show just the project name; Freddy owes the answer.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796759791298",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#C0392B",
+      "summary": "Deleted a large bulk ingest, fixed the CSV and re-uploaded, but the new lines are not showing up (no duplicate Job IDs since the old records were deleted).",
+      "statusCls": "badge-todo",
+      "status": "Needs response",
+      "date": "12/8",
+      "note": "Has a 👀 reaction but no reply or Jira yet; Ricardo/team owes the next action.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796773301133",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     }
   ]
 }
