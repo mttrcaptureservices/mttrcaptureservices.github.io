@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T00:15:49.952Z",
+  "lastUpdated": "2026-12-09T01:28:18.486Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -16,24 +16,8 @@
         "👀"
       ],
       "reactionsUnread": false,
-      "lastVerified": "2026-12-08"
-    },
-    {
-      "author": "Kailyn Jelniker",
-      "initials": "KJ",
-      "color": "#C0392B",
-      "summary": "Deleted a large bulk ingest, fixed the CSV and re-uploaded, but the new lines are not showing up (no duplicate Job IDs since the old records were deleted).",
-      "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
-      "date": "12/8",
-      "note": "Clark asked 4:14 PM whether the corrected CSV used the official template and what time it was submitted; no bulk-importer records have landed since her 3:41 PM post. Next action is Kailyn reply.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796773301133",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "owner": "Kailyn",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-08",
+      "owner": "Freddy"
     }
   ]
 }
