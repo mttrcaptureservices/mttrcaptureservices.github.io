@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:34:16.758Z",
+  "lastUpdated": "2026-12-09T22:16:33.215Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -10,13 +10,13 @@
       "status": "Waiting on requester",
       "date": "12/8",
       "jiraKey": "COP-2186",
-      "note": "Clark asked whether the delivery email title should show just the project name; Freddy owes the answer, then Ricardo implements on COP-2186.",
+      "note": "COP-2186 (To Do) tracks the Pacesetter-batch email exclusion; Freddy said at 1:47 PM he will disable automations on delivery meanwhile. Nothing owed from Clark; owner Ricardo.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)",
       "reactions": [
         "👀"
       ],
       "reactionsUnread": false,
-      "owner": "Freddy",
+      "owner": "Ricardo",
       "lastVerified": "2026-12-09"
     },
     {
