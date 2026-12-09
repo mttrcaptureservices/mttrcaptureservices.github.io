@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-09T22:55:00Z",
+  "lastUpdated": "2026-12-09T21:50:00Z",
   "threads": [
     {
       "author": "Freddy Arias",
       "initials": "FA",
       "color": "#7A4FB5",
-      "summary": "Upperline Health (2) should go back to normal scheduling, but the Pacesetter batch (UPPERHEALTHPACESETTERDEC251) must never show Upperline Health in any email, including the delivery email title and JOBID (JOBID6724885197581349673 case).",
+      "summary": "Wants Upperline Health (2) excluded from all emails (including the delivery email title and JOBID) for the Pacesetter batch UPPERHEALTHPACESETTERDEC251, while other Upperline jobs return to normal scheduling.",
       "statusCls": "badge-waiting",
-      "status": "Awaiting Ricardo",
+      "status": "Waiting on requester",
       "date": "12/8",
       "jiraKey": "COP-2186",
-      "note": "Ricardo asked whether the delivery email title should show just the project name; Freddy replied he will disable automations when delivering instead. Ricardo owes the call on whether COP-2186 still needs the delivery-email change or the thread can be closed.",
+      "note": "Clark asked whether the delivery email title should show just the project name; Freddy replied he will disable automations when delivering instead, so the permanent fix on COP-2186 is on hold unless Ricardo wants to pursue it.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)",
       "reactions": ["👀"],
       "reactionsUnread": false
