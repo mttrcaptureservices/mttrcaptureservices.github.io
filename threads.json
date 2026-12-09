@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T16:30:00Z",
+  "lastUpdated": "2026-12-09T18:13:44.715Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -12,8 +12,12 @@
       "jiraKey": "COP-2186",
       "note": "Clark asked Freddy whether the delivery email title should show just the project name; Freddy owes the answer before the fix proceeds.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM, message id 1796759791298)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-09",
+      "owner": "Freddy"
     }
   ]
 }
