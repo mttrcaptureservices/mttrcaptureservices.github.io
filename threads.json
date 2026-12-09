@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:50:00Z",
+  "lastUpdated": "2026-12-09T23:13:44.753Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -12,8 +12,11 @@
       "jiraKey": "COP-2186",
       "note": "Clark asked whether the delivery email title should show just the project name; Freddy replied he will disable automations when delivering instead, so the permanent fix on COP-2186 is on hold unless Ricardo wants to pursue it.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-09"
     }
   ]
 }
