@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T00:06:56Z",
+  "lastUpdated": "2026-12-09T00:15:49.952Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -12,21 +12,28 @@
       "jiraKey": "COP-2186",
       "note": "Ricardo asked whether delivery email titles should show just the project name; Freddy owes the answer.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796759791298",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-08"
     },
     {
       "author": "Kailyn Jelniker",
       "initials": "KJ",
       "color": "#C0392B",
       "summary": "Deleted a large bulk ingest, fixed the CSV and re-uploaded, but the new lines are not showing up (no duplicate Job IDs since the old records were deleted).",
-      "statusCls": "badge-todo",
-      "status": "Needs response",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
       "date": "12/8",
-      "note": "Has a 👀 reaction but no reply or Jira yet; Ricardo/team owes the next action.",
+      "note": "Clark asked 4:14 PM whether the corrected CSV used the official template and what time it was submitted; no bulk-importer records have landed since her 3:41 PM post. Next action is Kailyn reply.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796773301133",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Kailyn",
+      "lastVerified": "2026-12-08"
     }
   ]
 }
