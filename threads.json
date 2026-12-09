@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T12:00:00Z",
+  "lastUpdated": "2026-12-09T15:15:49.978Z",
   "threads": [
     {
       "author": "Freddy Arias",
@@ -12,8 +12,26 @@
       "jiraKey": "COP-2186",
       "note": "Clarifying question asked 12/8 about the delivery email title; Freddy owes the next reply.",
       "url": "https://teams.microsoft.com/l/message/19:75b41081030b408e9384f7d1800ef4c9@thread.tacv2/1796759791298",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Freddy",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#0F9D58",
+      "summary": "Livit December bulk upload: 163 jobs expected but only 158 landed, 5 missing. Follow-up in the COP-2190 bulk upload thread, addressed to Adjet.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting fix",
+      "date": "12/9",
+      "jiraKey": "COP-2190",
+      "note": "Airtable shows one contiguous block of 316 records (158 jobs) created 12/8, so the 5 jobs never arrived. Clark replied 12/9; Adjet to compare the CSV against Job IDs and find the 5.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796741784857?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796741784857&createdTime=1796741784857",
+      "owner": "Adjet",
+      "lastVerified": "2026-12-09"
     }
   ]
 }
