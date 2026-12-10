@@ -1,1 +1,19 @@
-{"lastUpdated":"2026-12-09T22:00:00Z","threads":[{"author":"Freddy Arias","initials":"FA","color":"#7A4FB5","summary":"Upperline Health (2) Pacesetter batch UPPERHEALTHPACESETTERDEC251: Upperline Health must not appear in delivery email title or JOBID; other Upperline jobs should return to normal scheduling.","statusCls":"badge-investigating","status":"Investigating","date":"12/8","jiraKey":"COP-2186","note":"Freddy is working around it by disabling automations when delivering; Ricardo's question on delivery email title wording is unanswered and the COP-2186 fix is still owed by Ricardo.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM)","reactions":["👀"],"reactionsUnread":false}]}
+{
+  "lastUpdated": "2026-12-09T18:10:00-08:00",
+  "threads": [
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#7B4FB5",
+      "summary": "Upperline Health (2) should return to normal scheduling, but jobs from Pacesetter batch UPPERHEALTHPACESETTERDEC251 must not show Upperline Health in any email, including the delivery email title and JOBID.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/8",
+      "jiraKey": "COP-2186",
+      "note": "Freddy will disable automations when delivering this batch as a workaround; COP-2186 (To Do, assigned to Ricardo) still owes the permanent exclusion and return to normal scheduling.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/8 11:56 AM, message id 1796759791298)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    }
+  ]
+}
