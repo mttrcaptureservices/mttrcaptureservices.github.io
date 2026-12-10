@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T20:08:00Z",
+  "lastUpdated": "2026-12-10T21:01:45.303Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -31,7 +31,21 @@
       "reactions": [
         "👀 (custom eyes)"
       ],
-      "reactionsUnread": false
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#2E7D32",
+      "summary": "Chewy: Troy corrected his hard-coded email request at 10:40 AM - Rene Martinelli should be on confirmation communications only, not on CT job invite emails.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting fix",
+      "date": "12/3",
+      "note": "Follow-up to the completed 12/3 Chewy request is unanswered since 10:40 AM; owed by Snehal.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796326728896?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796326728896&createdTime=1796326728896",
+      "owner": "Snehal",
+      "lastVerified": "2026-12-10"
     }
   ]
 }
