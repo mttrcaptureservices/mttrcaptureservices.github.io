@@ -5,14 +5,27 @@
       "author": "Ruby O'Connor",
       "initials": "RO",
       "color": "#2F6FB5",
-      "summary": "Asks to add Jonathan.blundell@crawco.co.uk as a recipient on all, and only, the model delivery emails for every job under Crawford UK (5).",
+      "summary": "Asks to add Jonathan.blundell@crawco.co.uk to all (and only) model delivery emails for every job under Crawford UK (5).",
       "statusCls": "badge-todo",
       "status": "Jira queued",
       "date": "12/10",
       "jiraKey": "COP-2193",
-      "note": "COP-2193 is created and assigned to Ricardo, who owes the model delivery email recipient change.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM, message id 1796915075172)",
+      "note": "COP-2193 is created and assigned to Ricardo, who owes the model-delivery email recipient change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM)",
       "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB0",
+      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it doesn't apply.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on approval",
+      "date": "11/25",
+      "note": "Ricardo asked Kailyn Jelniker on 11/30 to approve removing the language; no reply yet, so Kailyn owes the next action.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": ["👀", "❓"],
       "reactionsUnread": false
     }
   ]
