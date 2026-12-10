@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T21:10:00Z",
+  "lastUpdated": "2026-12-10T22:13:37.389Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -11,7 +11,10 @@
       "date": "11/25",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25)",
-      "reactions": ["👀", "❓"],
+      "reactions": [
+        "👀",
+        "❓"
+      ],
       "reactionsUnread": false
     },
     {
@@ -25,8 +28,11 @@
       "jiraKey": "COP-2193",
       "note": "COP-2193 is assigned to Ricardo, who owes the model delivery email change.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-10"
     },
     {
       "author": "Ryan Morrow",
@@ -38,8 +44,29 @@
       "date": "12/10",
       "note": "Needs the Airtable revision history pulled by Ricardo or Snehal to show who or what wrote the change and when.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/10 12:54 PM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#2E7D6B",
+      "summary": "Chewy follow-up on the completed COP-2187 request: Rene Martinelli should get the confirmation emails only, and be removed from the CT job invite (outreach) emails.",
+      "statusCls": "badge-todo",
+      "status": "Needs response",
+      "date": "12/3",
+      "jiraKey": "COP-2187",
+      "note": "Troy posted the correction 10:40 AM 12/10, unanswered as of 2:15 PM. COP-2187 is Complete, so this needs a follow-up from Snehal or Ricardo.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796326728896?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796326728896&createdTime=1796326728896",
+      "reactions": [
+        "Checkmark button"
+      ],
+      "reactionsUnread": false,
+      "owner": "Snehal",
+      "lastVerified": "2026-12-10"
     }
   ]
 }
