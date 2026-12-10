@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T19:14:54.079Z",
+  "lastUpdated": "2026-12-10T20:08:00Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -12,7 +12,7 @@
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
       "reactions": [
-        "👀 (eyes-right)",
+        "👀 (custom eyes-right)",
         "❓"
       ],
       "reactionsUnread": false
@@ -21,46 +21,17 @@
       "author": "Ruby O'Connor",
       "initials": "RO",
       "color": "#2F6FB5",
-      "summary": "Wants four Crawford UK (5) contacts (Jonathan.blundell, Simon.cox, Stephen.hendry, Samantha.brook) added to the model delivery emails only, for all jobs under Crawford UK (5).",
+      "summary": "Wants Jonathan.blundell@crawco.co.uk added to the model delivery emails only, for all jobs under Crawford UK (5).",
       "statusCls": "badge-todo",
       "status": "Jira queued",
       "date": "12/10",
       "jiraKey": "COP-2193",
-      "note": "COP-2193 is assigned to Ricardo, who owes the model delivery email change; a scope comment was added because the ticket title only named one of the four addresses.",
+      "note": "COP-2193 is assigned to Ricardo, who owes the model delivery email change.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM)",
       "reactions": [
-        "👀"
+        "👀 (custom eyes)"
       ],
       "reactionsUnread": false
-    },
-    {
-      "author": "Ryan Morrow",
-      "initials": "RM",
-      "color": "#B5562F",
-      "summary": "Wants BMO reminder emails sent 48 hours in advance for all Bank of Montreal contracts, to reduce last-minute cancellations.",
-      "statusCls": "badge-todo",
-      "status": "Jira queued",
-      "date": "12/10",
-      "jiraKey": "COP-2194",
-      "note": "COP-2194 is assigned to Ricardo, who owes the per-client reminder timing change (approach to be discussed with Snehal Meled).",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/10 10:01 AM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false
-    },
-    {
-      "author": "Troy Lowry",
-      "initials": "TL",
-      "color": "#2E7D32",
-      "summary": "Chewy: the extra confirmation-email recipient Snehal added is only wanted on confirmation emails, not CT job invite emails. Troy asks to remove him from the CT outreach emails.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting fix",
-      "date": "12/8",
-      "note": "Follow-up posted 10:40 AM 12/10 to Ricardo and Snehal, no reply yet. Owner Snehal; Clark sent nothing.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796326728896?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796326728896&createdTime=1796326728896",
-      "owner": "Snehal",
-      "lastVerified": "2026-12-10"
     }
   ]
 }
