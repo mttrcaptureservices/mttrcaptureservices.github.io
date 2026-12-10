@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-10T07:10:00-08:00",
+  "lastUpdated": "2026-12-10T15:20:00Z",
   "threads": [
     {
       "author": "Ruby O'Connor",
       "initials": "RO",
-      "color": "#8e44ad",
-      "summary": "Asks to add Jonathan.blundell@crawco.co.uk to all of, and only, the model delivery emails for every job under Crawford UK (5).",
+      "color": "#2F6FB5",
+      "summary": "Asks to add Jonathan.blundell@crawco.co.uk as a recipient on all, and only, the model delivery emails for every job under Crawford UK (5).",
       "statusCls": "badge-todo",
-      "status": "Queued in Jira",
+      "status": "Jira queued",
       "date": "12/10",
       "jiraKey": "COP-2193",
-      "note": "Ticket COP-2193 created and assigned to Ricardo; next action is Ricardo locating the model delivery recipient setting for Crawford UK (5) and applying the change.",
-      "url": "https://teams.cloud.microsoft/",
+      "note": "COP-2193 is created and assigned to Ricardo, who owes the model delivery email recipient change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM, message id 1796915075172)",
       "reactions": ["👀"],
       "reactionsUnread": false
     }
