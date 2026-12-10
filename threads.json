@@ -1,1 +1,45 @@
-{"lastUpdated":"2026-12-10T21:55:00Z","threads":[{"author":"Stephenie Yong","initials":"SY","color":"#7A4FB5","summary":"Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.","statusCls":"badge-waiting","status":"Awaiting approval","date":"11/25","note":"Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)","reactions":["👀","❓"],"reactionsUnread":false},{"author":"Ruby O'Connor","initials":"RO","color":"#2F6FB5","summary":"Wants Jonathan.blundell@crawco.co.uk added to the model delivery emails only, for all jobs under Crawford UK (5).","statusCls":"badge-todo","status":"Jira queued","date":"12/10","jiraKey":"COP-2193","note":"COP-2193 is assigned to Ricardo, who owes the model delivery email change.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM)","reactions":["👀"],"reactionsUnread":false},{"author":"Ryan Morrow","initials":"RM","color":"#B5632F","summary":"Asks what changed Richanda Bryant's SubTech status from Active to Inactive under Hayley Davidson's organization (AT Subtech Management form or something else) and the exact timestamp.","statusCls":"badge-waiting","status":"Awaiting team","date":"12/10","note":"Needs the Airtable revision history for record recj0vRBF1hLSkiF0; Ricardo or Snehal owe the lookup.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/10 12:54 PM)","reactions":["👀"],"reactionsUnread":false}]}
+{
+  "lastUpdated": "2026-12-10T21:10:00Z",
+  "threads": [
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB5",
+      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25)",
+      "reactions": ["👀", "❓"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Ruby O'Connor",
+      "initials": "RO",
+      "color": "#2F6FB5",
+      "summary": "Wants Jonathan.blundell@crawco.co.uk added to the model delivery emails only, for all jobs under Crawford UK (5).",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/10",
+      "jiraKey": "COP-2193",
+      "note": "COP-2193 is assigned to Ricardo, who owes the model delivery email change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Ryan Morrow",
+      "initials": "RM",
+      "color": "#B5632F",
+      "summary": "Asks what part of the API changed Richanda Bryant's SubTech status from Active to Inactive under Hayley Davidson's org, and the exact timestamp (record recj0vRBF1hLSkiF0).",
+      "statusCls": "badge-investigating",
+      "status": "Awaiting team",
+      "date": "12/10",
+      "note": "Needs the Airtable revision history pulled by Ricardo or Snehal to show who or what wrote the change and when.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/10 12:54 PM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    }
+  ]
+}
