@@ -1,20 +1,18 @@
 {
-  "lastUpdated": "2026-12-09T12:00:00-08:00",
+  "lastUpdated": "2026-12-10T07:10:00-08:00",
   "threads": [
     {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#7B61FF",
-      "summary": "Upperline Health (2) should return to normal scheduling; JOBID6724885197581349673 auto-sent to treece@pacesetter-health.com, who did not request it. Pacesetter batch UPPERHEALTHPACESETTERDEC251 must not show Upperline Health in any email.",
-      "statusCls": "badge-investigating",
-      "status": "Investigating",
-      "date": "12/8",
-      "jiraKey": "COP-2186",
-      "note": "Freddy will disable automations when delivering this batch; COP-2186 stays open for the permanent exclusion of the batch and return to normal scheduling for other Upperline Health (2) jobs. Next action is on Ricardo.",
-      "url": "https://teams.microsoft.com/l/message/19:75b41081030b408e9384f7d1800ef4c9@thread.tacv2/1796759791298",
-      "reactions": [
-        "👀"
-      ],
+      "author": "Ruby O'Connor",
+      "initials": "RO",
+      "color": "#8e44ad",
+      "summary": "Asks to add Jonathan.blundell@crawco.co.uk to all of, and only, the model delivery emails for every job under Crawford UK (5).",
+      "statusCls": "badge-todo",
+      "status": "Queued in Jira",
+      "date": "12/10",
+      "jiraKey": "COP-2193",
+      "note": "Ticket COP-2193 created and assigned to Ricardo; next action is Ricardo locating the model delivery recipient setting for Crawford UK (5) and applying the change.",
+      "url": "https://teams.cloud.microsoft/",
+      "reactions": ["👀"],
       "reactionsUnread": false
     }
   ]
