@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T21:01:45.303Z",
+  "lastUpdated": "2026-12-10T21:07:40.881Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -45,6 +45,19 @@
       "note": "Follow-up to the completed 12/3 Chewy request is unanswered since 10:40 AM; owed by Snehal.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796326728896?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796326728896&createdTime=1796326728896",
       "owner": "Snehal",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "author": "Ryan Morrow",
+      "initials": "RM",
+      "color": "#2E7D32",
+      "summary": "Asks which part of the API or the AT Subtech Management form changed a SubTech record (Richanda Bryant under Hayley Davidson) from Active to Inactive, and the exact timestamp.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting decision",
+      "date": "12/10",
+      "note": "Record reads Inactive with reason flag CTG flagged as inactive; who/what wrote it and when needs Airtable revision history. Ricardo or Snehal to pull it.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796936055566?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796936055566&createdTime=1796936055566",
+      "owner": "Ricardo",
       "lastVerified": "2026-12-10"
     }
   ]
