@@ -1,1 +1,19 @@
-{"lastUpdated":"2026-12-11T16:07:08Z","threads":[{"author":"Stephenie Yong","initials":"SY","color":"#7A4FB5","summary":"Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.","statusCls":"badge-waiting","status":"Awaiting approval","date":"11/25","jiraKey":"COP-2181","note":"Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)","reactions":["👀","❓"],"reactionsUnread":false}]}
+{
+  "lastUpdated": "2026-12-11T00:00:00Z",
+  "threads": [
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB5",
+      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": ["👀", "❓"],
+      "reactionsUnread": false
+    }
+  ]
+}
