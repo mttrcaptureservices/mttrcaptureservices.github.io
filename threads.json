@@ -1,4 +1,19 @@
 {
-  "lastUpdated": "2026-12-11T15:00:00Z",
-  "threads": []
+  "lastUpdated": "2026-12-11T15:13:45.018Z",
+  "threads": [
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#2E7D9A",
+      "summary": "CT job invite email is missing line item payout details for JOBID6724616744424025192 (legacy Spec Ops base).",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/10",
+      "jiraKey": "COP-2195",
+      "note": "Ricardo asked Troy 12/10 4:35 PM whether to transfer the job to Parent Base so his team operates it there; Troy owes the answer.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796941334129?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796941334129&createdTime=1796941334129",
+      "owner": "Troy",
+      "lastVerified": "2026-12-11"
+    }
+  ]
 }
