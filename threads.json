@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T23:10:00Z",
+  "lastUpdated": "2026-12-10T18:20:00Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -11,7 +11,7 @@
       "date": "11/25",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": ["eyes-right (custom 👀)", "❓"],
+      "reactions": ["👀", "❓"],
       "reactionsUnread": false
     },
     {
@@ -29,28 +29,15 @@
       "reactionsUnread": false
     },
     {
-      "author": "Ryan Morrow",
-      "initials": "RM",
-      "color": "#B5742F",
-      "summary": "Asks what changed a SubTech's status from Active to Inactive (AT Subtech Management form or something else) and the exact timestamp.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting team",
-      "date": "12/10",
-      "note": "Answer lives only in the Airtable revision history; Ricardo or Snehal owe the lookup and timestamp.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/10 12:54 PM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
-    },
-    {
       "author": "Troy Lowry",
       "initials": "TL",
-      "color": "#2FB58A",
-      "summary": "Line item payout details are missing from the CT job invite email for JOBID6724616744424025192 even though they are on the Airtable line item.",
-      "statusCls": "badge-todo",
-      "status": "Jira queued",
+      "color": "#B5542F",
+      "summary": "JOBID6724616744424025192: line item payout details are missing from the CT job invite email even though they are filled in on the Airtable record.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
       "date": "12/10",
       "jiraKey": "COP-2195",
-      "note": "COP-2195 is assigned to Ricardo, who owes the root-cause investigation of the invite email automation.",
+      "note": "Ricardo asked Troy why the legacy Spec Ops base is used for non-Roche jobs; Troy owes the answer before investigation starts.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/10 2:22 PM)",
       "reactions": ["👀"],
       "reactionsUnread": false
