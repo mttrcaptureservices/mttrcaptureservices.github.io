@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T18:20:00Z",
+  "lastUpdated": "2026-12-11T00:13:10.432Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -11,7 +11,10 @@
       "date": "11/25",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": ["👀", "❓"],
+      "reactions": [
+        "👀",
+        "❓"
+      ],
       "reactionsUnread": false
     },
     {
@@ -25,7 +28,9 @@
       "jiraKey": "COP-2193",
       "note": "COP-2193 is assigned to Ricardo, who owes the model delivery email change.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ruby O'Connor 12/10 7:04 AM)",
-      "reactions": ["👀"],
+      "reactions": [
+        "👀"
+      ],
       "reactionsUnread": false
     },
     {
@@ -37,10 +42,14 @@
       "status": "Waiting on requester",
       "date": "12/10",
       "jiraKey": "COP-2195",
-      "note": "Ricardo asked Troy why the legacy Spec Ops base is used for non-Roche jobs; Troy owes the answer before investigation starts.",
+      "note": "Ricardo is investigating COP-2195 and asked Troy at 3:55 PM why the legacy Spec Ops base is used for non-Roche jobs; Troy owes that answer.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/10 2:22 PM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Troy",
+      "lastVerified": "2026-12-10"
     }
   ]
 }
