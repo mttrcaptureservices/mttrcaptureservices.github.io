@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:36:18.048Z",
+  "lastUpdated": "2026-12-14T22:20:00Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -12,24 +12,8 @@
       "jiraKey": "COP-2181",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": [
-        "👀"
-      ],
+      "reactions": ["👀", "❓"],
       "reactionsUnread": false
-    },
-    {
-      "author": "Troy Lowry",
-      "initials": "TL",
-      "color": "#2E7D32",
-      "summary": "Asks to remove Rene Martinelli from Chewy CT job invite emails, keeping him on confirmations only.",
-      "statusCls": "badge-todo",
-      "status": "Awaiting fix",
-      "date": "12/10",
-      "jiraKey": "COP-2196",
-      "note": "Ticket filed 12/14 and reply sent; waiting on Ricardo or Snehal to update the Chewy recipient lists.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796326728896?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796326728896&createdTime=1796326728896",
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-14"
     }
   ]
 }
