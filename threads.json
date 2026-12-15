@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T19:35:00Z",
+  "lastUpdated": "2026-12-15T20:15:00.317Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -12,8 +12,24 @@
       "jiraKey": "COP-2181",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": ["👀", "❓"],
+      "reactions": [
+        "👀",
+        "❓"
+      ],
       "reactionsUnread": false
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#2E7D32",
+      "summary": "Asks Ricardo to change SN2414045 Phase10 (record 93125) back to Scheduled from Cancelled Last Minute; client and tech are aware.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting decision",
+      "date": "12/15",
+      "note": "Ricardo to confirm the status change; it removes the 50 percent CLM charge and payout.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797365378030?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797365378030&createdTime=1797365378030",
+      "owner": "Ricardo",
+      "lastVerified": "2026-12-15"
     }
   ]
 }
