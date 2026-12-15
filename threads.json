@@ -1,4 +1,18 @@
 {
-  "lastUpdated": "2026-12-14T21:40:00-08:00",
-  "threads": []
+  "lastUpdated": "2026-12-15T17:00:54.196Z",
+  "threads": [
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#7B61FF",
+      "summary": "Caitlin asks for the same Airtable access as Stephenie and Ruby to be able to run bulk uploads.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting access grant",
+      "date": "12/15",
+      "note": "Access request in the 12/8 bulk-upload access thread, posted 8:53 AM 12/15. Ricardo or Adjet grant it; Clark cannot.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1796741784857?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1796741784857&createdTime=1796741784857",
+      "owner": "Ricardo",
+      "lastVerified": "2026-12-15"
+    }
+  ]
 }
