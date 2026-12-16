@@ -1,46 +1,7 @@
 {
-  "lastUpdated": "2026-12-16T20:15:00Z",
+  "lastUpdated": "2026-12-16T21:10:00Z",
   "threads": [
-    {
-      "author": "Don Fraser",
-      "initials": "DF",
-      "color": "#D9822B",
-      "summary": "Techs get a 414 Request-URI Too Large when opening job requests; two sample jobs carry very long scan requirement and additional details text.",
-      "statusCls": "badge-investigating",
-      "status": "Investigating",
-      "date": "12/16",
-      "jiraKey": "COP-2197",
-      "note": "Ricardo owes the fix; Don to send any other affected Job IDs to add to the ticket.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Don Fraser 12/16 10:22 AM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
-    },
-    {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#2B8AD9",
-      "summary": "Asks whether Welltower - Canada tech payouts are supposed to show in USD, since techs see CAD.",
-      "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
-      "date": "12/15",
-      "note": "New Canada records 115898-115900 show CAD as CT currency; waiting on Kailyn Jelniker's input and Freddy to say which job the techs saw CAD on.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/15 2:55 PM)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
-    },
-    {
-      "author": "Stephenie Yong",
-      "initials": "SY",
-      "color": "#7A4FB5",
-      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.",
-      "statusCls": "badge-waiting",
-      "status": "Awaiting approval",
-      "date": "11/25",
-      "jiraKey": "COP-2181",
-      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": ["👀", "❓"],
-      "reactionsUnread": false
-    }
+    {"author":"Don Fraser","initials":"DF","color":"#2E86AB","summary":"Techs get a '414 Request-URI Too Large' when opening job requests to view details and accept jobs; two example Job IDs flagged with very long scan requirement/additional details text.","statusCls":"badge-investigating","status":"Investigating","date":"12/16","jiraKey":"COP-2197","note":"Ricardo owes the fix; Don Fraser to send any other affected Job IDs to add to the ticket.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Don Fraser 12/16 10:22 AM, message id 1797445369780)","reactions":["👀"],"reactionsUnread":false},
+    {"author":"Freddy Arias","initials":"FA","color":"#C0392B","summary":"Techs ask why Welltower - Canada payouts show in CAD instead of USD and whether that is expected.","statusCls":"badge-waiting","status":"Waiting on requester","date":"12/15","note":"Kailyn confirmed techs should be paid in USD (customer billed CAD); Freddy Arias owes clarification of what techs actually see (e.g. 'CAD' in the job acceptance Jotform).","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/15 2:55 PM, message id 1797375343118)","reactions":["👀"],"reactionsUnread":false}
   ]
 }
