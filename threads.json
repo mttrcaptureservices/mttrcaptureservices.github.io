@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T06:59:56.284Z",
+  "lastUpdated": "2026-12-16T07:55:00Z",
   "threads": [
     {
       "author": "Stephenie Yong",
@@ -11,26 +11,22 @@
       "date": "11/25",
       "jiraKey": "COP-2181",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": [
-        "👀",
-        "❓"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-15"
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1795615001619",
+      "reactions": ["👀", "❓", "🎉"],
+      "reactionsUnread": false
     },
     {
       "author": "Freddy Arias",
       "initials": "FA",
-      "color": "#2E8B8B",
-      "summary": "Techs asked why Welltower Canada payouts show in CAD instead of USD, and whether USD is expected.",
+      "color": "#D9822B",
+      "summary": "Techs report Welltower - Canada payouts showing in CAD instead of USD; asks to confirm they should show USD.",
       "statusCls": "badge-waiting",
       "status": "Waiting on requester",
       "date": "12/15",
-      "note": "Payouts should stay USD. New Canada records 115898-115900 show CT currency CAD (11/25 jobs were USD; 12/2 email label fix in place). Ricardo to confirm cause; Freddy asked which job.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797375343118?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797375343118&createdTime=1797375343118",
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-15"
+      "note": "Ricardo confirmed payouts should stay USD but new Canada records 115898-115900 show CAD as CT currency; Freddy owes which job the techs saw CAD on, and the team still needs to confirm the regression.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797375343118",
+      "reactions": ["👀"],
+      "reactionsUnread": false
     }
   ]
 }
