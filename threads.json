@@ -1,6 +1,33 @@
 {
-  "lastUpdated": "2026-12-16T18:27:38.377Z",
+  "lastUpdated": "2026-12-16T20:15:00Z",
   "threads": [
+    {
+      "author": "Don Fraser",
+      "initials": "DF",
+      "color": "#D9822B",
+      "summary": "Techs get a 414 Request-URI Too Large when opening job requests; two sample jobs carry very long scan requirement and additional details text.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/16",
+      "jiraKey": "COP-2197",
+      "note": "Ricardo owes the fix; Don to send any other affected Job IDs to add to the ticket.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Don Fraser 12/16 10:22 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#2B8AD9",
+      "summary": "Asks whether Welltower - Canada tech payouts are supposed to show in USD, since techs see CAD.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/15",
+      "note": "New Canada records 115898-115900 show CAD as CT currency; waiting on Kailyn Jelniker's input and Freddy to say which job the techs saw CAD on.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/15 2:55 PM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
     {
       "author": "Stephenie Yong",
       "initials": "SY",
@@ -11,57 +38,9 @@
       "date": "11/25",
       "jiraKey": "COP-2181",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1795615001619",
-      "reactions": [
-        "👀",
-        "❓",
-        "🎉"
-      ],
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": ["👀", "❓"],
       "reactionsUnread": false
-    },
-    {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#D9822B",
-      "summary": "Techs report Welltower - Canada payouts showing in CAD instead of USD; asks to confirm they should show USD.",
-      "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
-      "date": "12/15",
-      "note": "Ricardo confirmed payouts should stay USD but new Canada records 115898-115900 show CAD as CT currency; Freddy owes which job the techs saw CAD on, and the team still needs to confirm the regression.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797375343118",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false,
-      "lastVerified": "2026-12-16",
-      "owner": "Freddy"
-    },
-    {
-      "author": "Don Fraser",
-      "initials": "DF",
-      "color": "#C2410C",
-      "summary": "Techs get a 414 Request-URI Too Large when opening CT job requests; two jobs named, both with very long scan requirements and additional details text.",
-      "statusCls": "badge-investigating",
-      "status": "Investigating",
-      "date": "12/16",
-      "jiraKey": "COP-2197",
-      "note": "Ticket filed and assigned to Ricardo; Clark replied with the key. Next action is on Ricardo.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797445369780?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797445369780&createdTime=1797445369780",
-      "owner": "Ricardo",
-      "lastVerified": "2026-12-16"
-    },
-    {
-      "author": "Kailyn Jelniker",
-      "initials": "KJ",
-      "color": "#7C3AED",
-      "summary": "Unexpected INC allocation on two MOWAX December batch store jobs (STORE28 and STORE406).",
-      "statusCls": "badge-waiting",
-      "status": "Assigned to Snehal",
-      "date": "12/16",
-      "note": "A teammate replied that they are looking into it; no Clark action.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797369674015?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797369674015&createdTime=1797369674015",
-      "owner": "Snehal",
-      "lastVerified": "2026-12-16"
     }
   ]
 }
