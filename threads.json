@@ -1,1 +1,22 @@
-{"lastUpdated": "2026-12-16T18:15:00-08:00", "threads": []}
+{
+  "lastUpdated": "2026-12-18T02:02:59.865Z",
+  "threads": [
+    {
+      "author": "Oriana Ooi",
+      "initials": "OO",
+      "color": "#8764B8",
+      "summary": "Reports five UK (Scotland) capture requests from CVS UK Ltd (2) requester Manak Basra missing from Airtable with no notification emails.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/17",
+      "note": "Airtable shows nothing for CVS UK Ltd (2) since 11/25 while the shared form is healthy; asked Oriana for submit time and whether Jotform confirmation arrived.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797556003032?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797556003032&createdTime=1797556003032",
+      "owner": "Oriana",
+      "lastVerified": "2026-12-17",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    }
+  ]
+}
