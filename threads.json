@@ -1,1 +1,21 @@
-{"lastUpdated": "2026-12-19T04:25:00Z", "threads": []}
+{
+  "lastUpdated": "2026-12-21T19:10:00Z",
+  "threads": [
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#6A1B9A",
+      "summary": "UHG asks whether their ordering Jotform can be split in two so the Job Requestor submits the job and the On-Site Contact submits scheduling details separately.",
+      "statusCls": "badge-waiting",
+      "status": "On hold",
+      "date": "8/31",
+      "jiraKey": "COP-2096",
+      "note": "COP-2096 is On-Hold and assigned to Snehal; Kailyn was to assemble UHG's full change list once feasibility was confirmed, so she owes that list.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    }
+  ]
+}
