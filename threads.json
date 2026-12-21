@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-21T21:15:00Z",
+  "lastUpdated": "2026-12-21T22:20:00Z",
   "threads": [
     {
-      "author": "Kailyn Jelniker",
-      "initials": "KJ",
-      "color": "#6A1B9A",
-      "summary": "Asks whether the UHG ordering Jotform can be split in two: the Job Requestor submits the job, and the On-Site Contact submits scheduling details in a separate form.",
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB5",
+      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.",
       "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
-      "date": "8/31",
-      "jiraKey": "COP-2096",
-      "note": "Snehal asked Kailyn on 9/8 for further client details before making the Option 1 / Option 2 changes; Kailyn owes the details.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1788202147147",
-      "reactions": ["👀"],
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30, no reply yet); Ricardo owes the change once approved.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": ["👀", "❓"],
       "reactionsUnread": false
     }
   ]
