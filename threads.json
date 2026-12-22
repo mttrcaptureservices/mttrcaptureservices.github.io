@@ -1,1 +1,61 @@
-{"lastUpdated": "2026-12-22T03:07:00Z", "threads": []}
+{
+  "lastUpdated": "2026-12-22T18:15:00Z",
+  "threads": [
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#6A1B9A",
+      "summary": "MOWAXBATCH7DEC26STORE535 (Bloomington, IL) was auto-assigned Springfield, MO as Scheduling City (380 miles); suspects the Springfield, MO card has an Illinois lat/long.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/22",
+      "jiraKey": "COP-2215",
+      "note": "Ricardo owes the card/lat-long check and fix; Ryan Morrow was asked to confirm whether the card is MO or IL.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:00 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#6A1B9A",
+      "summary": "Asks how to set up Choice Hotels (7) (new order form, 5% discount, live 2/1/27): Choice4 plus Discount Rate, or a new custom pricebook, and which MP Client Data fields matter.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/22",
+      "jiraKey": "COP-2216",
+      "note": "Ricardo owes the recommendation and the MP Client setup before 2/1/27.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:06 AM)",
+      "reactions": ["👀", "❤️"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#00897B",
+      "summary": "MOWAXBATCH5DEC26STORE164: confirmation email showed a $249.54 payout but Airtable shows the correct VHT payout of $196.74.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2131",
+      "note": "Added to existing COP-2131 (assigned to Adjet Kodia); Caitlin confirmed the understanding, the team owes the fix.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 9:25 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Ryan Morrow",
+      "initials": "RM",
+      "color": "#EF6C00",
+      "summary": "Griffis Residential (11) shows Contract Expired despite having money and time; asks for the cause and the fix so he can correct similar MP Client records himself.",
+      "statusCls": "badge-todo",
+      "status": "Jira queued",
+      "date": "12/22",
+      "jiraKey": "COP-2217",
+      "note": "Ricardo owes the root cause and a short fix note for Ryan.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/22 9:26 AM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    }
+  ]
+}
