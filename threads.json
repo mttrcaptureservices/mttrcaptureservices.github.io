@@ -1,14 +1,151 @@
 {
-  "lastUpdated": "2026-12-22T20:15:00Z",
+  "lastUpdated": "2026-12-22T21:20:00Z",
   "threads": [
-    {"author":"Kailyn Jelniker","initials":"KJ","color":"#6A1B9A","summary":"UHG wants a dropdown at the top of their Jotform so the Job Requestor submits the job and the On-Site Contact separately submits the Scheduling Details.","statusCls":"badge-investigating","status":"Investigating","date":"8/31","jiraKey":"COP-2096","note":"COP-2096 is assigned to Snehal Meled, who owns the next action.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1788202147147","reactions":["👀"],"reactionsUnread":false},
-    {"author":"Stephenie Yong","initials":"SY","color":"#0E7C86","summary":"Asks to remove the 'NOTE: Photography Services' line from the confirmation email because it confuses techs on scans where it does not apply.","statusCls":"badge-waiting","status":"Awaiting approval","date":"11/25","jiraKey":"COP-2181","note":"Waiting on Kailyn Jelniker to approve removing the language; Ricardo owes the change once approved.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1795615001619","reactions":["eyes-right (custom 👀)","❓"],"reactionsUnread":false},
-    {"author":"Kailyn Jelniker","initials":"KJ","color":"#6A1B9A","summary":"Choice Hotels signed a new order form starting 2/1/27 (MP Client Choice Hotels (7), same pricebook with a 5% discount); asks how to set up the new MP Client and which MP Client Data fields to watch.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2216","note":"Ricardo owes the MP Client setup guidance via COP-2216.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797959167444","reactions":["👀","❤️"],"reactionsUnread":false},
-    {"author":"Ryan Morrow","initials":"RM","color":"#C77700","summary":"Griffis Residential (11) has money and time but shows Contract Expired; asks for the cause and the MP Client fix so he can correct these himself.","statusCls":"badge-todo","status":"Jira queued","date":"12/22","jiraKey":"COP-2217","note":"COP-2217 is assigned to Ricardo, who owes the root cause and fix steps.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797960368199","reactions":["👀"],"reactionsUnread":false},
-    {"author":"Caitlin Suh","initials":"CS","color":"#1565C0","summary":"For MOWAXBATCH5DEC26STORE164 the confirmation email showed a $249.54 CT payout but Airtable shows the correct VHT payout of $196.74.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2131","note":"Caitlin confirmed the summary; the fix sits on COP-2131, assigned to Adjet Kodia.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797960354903","reactions":["👀"],"reactionsUnread":false},
-    {"author":"Kailyn Jelniker","initials":"KJ","color":"#6A1B9A","summary":"MOWAXBATCH7DEC26STORE535 (Bloomington, IL) auto-assigned Springfield, MO as Scheduling City; suspects the Springfield, MO card has Illinois coordinates.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2215","note":"Snehal found the Springfield, MO tech stored at Springfield, IL coordinates and is fixing the In Network Cities table.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797958807748","reactions":["👀"],"reactionsUnread":false},
-    {"author":"Freddy Arias","initials":"FA","color":"#AD1457","summary":"Heartland Dental jobs are coming in without a CL Price Code (two example job IDs given).","statusCls":"badge-todo","status":"Jira queued","date":"12/22","jiraKey":"COP-2218","note":"COP-2218 is assigned to Ricardo, who owes the diagnosis and fix.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797963834579","reactions":["👀"],"reactionsUnread":false},
-    {"author":"Freddy Arias","initials":"FA","color":"#AD1457","summary":"Upperline Health's contact gets no automated emails because treece@pacesetter-health.com still receives them; wants normal automations restored except for UPPERHEALTHPACESETTER jobs.","statusCls":"badge-todo","status":"Jira queued","date":"12/22","jiraKey":"COP-2186","note":"Added to COP-2186 (temporary Pacesetter setup), assigned to Ricardo, who owes the email automation change.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797965757775","reactions":["👀"],"reactionsUnread":false},
-    {"author":"Don Fraser","initials":"DF","color":"#37474F","summary":"On CE Group job JOBID6728285888514409168 a manually added additional detail (tall tripod for above-ceiling captures) appeared only in the first client confirmation, not in tech or reminder emails.","statusCls":"badge-todo","status":"Jira queued","date":"12/22","jiraKey":"COP-2219","note":"COP-2219 is assigned to Ricardo, who owes the root cause and fix.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797969452889","reactions":["👀"],"reactionsUnread":false}
+    {
+      "author": "Don Fraser",
+      "initials": "DF",
+      "color": "#2F6DB5",
+      "summary": "Asks why a manually added Additional Details note (tall tripod for above-ceiling captures) on JOBID6728285888514409168 (CE Group - Vital Care) reached only the client confirmation email, not tech or reminder emails.",
+      "statusCls": "badge-todo",
+      "status": "Queued",
+      "date": "12/22",
+      "jiraKey": "COP-2219",
+      "note": "Ticket in To Do with Ricardo; Ricardo owes the investigation.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Don Fraser 12/22 11:57 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#C2185B",
+      "summary": "MOWAXBATCH5DEC26STORE164: confirmation email showed $249.54 payout while Airtable shows the correct VHT payout of $196.74.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2131",
+      "note": "Added to existing COP-2131 (In Progress, Adjet Kodia); Adjet owes the fix. Caitlin confirmed the summary.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 9:25 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#6A1B9A",
+      "summary": "Auto-assign picked Springfield, MO for MOWAXBATCH7DEC26STORE535 in Bloomington, IL; suspects the Springfield, MO card carries Illinois coordinates.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2215",
+      "note": "Snehal found root cause (tech stored at Springfield, IL coordinates in In Network Cities) and is fixing the table; Snehal owes the fix, ticket still To Do.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:00 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#6A1B9A",
+      "summary": "Choice Hotels (7) starts 2/1/27 with a 5% discount; asks whether to use Choice4 plus Discount Rate or build a new custom pricebook, and which other MP Client Data fields matter.",
+      "statusCls": "badge-todo",
+      "status": "Queued",
+      "date": "12/22",
+      "jiraKey": "COP-2216",
+      "note": "Ricardo owes an answer on the pricebook approach before the 2/1/27 start.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:06 AM)",
+      "reactions": [
+        "👀",
+        "❤️"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Ryan Morrow",
+      "initials": "RM",
+      "color": "#00897B",
+      "summary": "Griffis Residential (11) shows Contract Expired despite having money and time; asks for the cause and fix so coordinators can self-correct.",
+      "statusCls": "badge-todo",
+      "status": "Queued",
+      "date": "12/22",
+      "jiraKey": "COP-2217",
+      "note": "Ricardo owes the root cause and the self-serve fix.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/22 9:26 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#E65100",
+      "summary": "Heartland Dental jobs (JOBID6737715211416826121, JOBID6737722325213706768) are arriving without a CL Price Code.",
+      "statusCls": "badge-todo",
+      "status": "Queued",
+      "date": "12/22",
+      "jiraKey": "COP-2218",
+      "note": "Ricardo owes the root cause and fix.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:23 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#E65100",
+      "summary": "Upperline Health contact is not receiving automated emails because treece@pacesetter-health.com still gets them; wants normal automations restored except for UPPERHEALTHPACESETTER jobs.",
+      "statusCls": "badge-todo",
+      "status": "Queued",
+      "date": "12/22",
+      "jiraKey": "COP-2186",
+      "note": "Added to existing COP-2186; Ricardo owes the change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:55 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB5",
+      "summary": "Asks to remove the NOTE: Photography Services line from the confirmation email because it confuses techs on scans where it does not apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": [
+        "👀",
+        "❓"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#6A1B9A",
+      "summary": "UHG: asks whether the ordering Jotform can be split so the Job Requestor submits the job and the On-Site Contact submits scheduling details separately.",
+      "statusCls": "badge-waiting",
+      "status": "On hold",
+      "date": "8/31",
+      "jiraKey": "COP-2096",
+      "note": "Ticket On-Hold with Snehal Meled, who asked Kailyn for further client details on 9/8; Kailyn owes the details.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    }
   ]
 }
