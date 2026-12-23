@@ -1,53 +1,46 @@
 {
-  "lastUpdated": "2026-12-23T20:08:31.955Z",
+  "lastUpdated": "2026-12-23T20:15:00Z",
   "threads": [
     {
       "author": "Caitlin Suh",
       "initials": "CS",
-      "color": "#2E86AB",
-      "summary": "JOBID6719605720944128324: client wants 40 360 photos; asks how to flag the count in tech notes and charge the client.",
+      "color": "#C2185B",
+      "summary": "Client wants 40 360 photos on JOBID6719605720944128324 and asks how to flag the count in tech notes and charge the client for the additional 360s.",
       "statusCls": "badge-waiting",
-      "status": "Waiting on internal answer",
+      "status": "Waiting on team input",
       "date": "12/22",
       "jiraKey": "COP-2220",
-      "note": "Vocon Digital (5) has no 360 fee in its MP Client record; Ricardo asked Kailyn Jelniker how to charge it and is waiting on her.",
+      "note": "Vocon Digital (5) has no 360 fee in its MP Client record; Ricardo asked Kailyn Jelniker how to charge it, and Kailyn owes the answer.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 1:23 PM)",
-      "reactions": [
-        "👀"
-      ],
+      "reactions": ["👀"],
       "reactionsUnread": false
     },
     {
       "author": "Stephenie Yong",
       "initials": "SY",
       "color": "#7A4FB5",
-      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.",
+      "summary": "Asks to remove (or make conditional) the 'NOTE: Photography Services' text from the confirmation email because techs re-scan or abandon jobs where it does not apply.",
       "statusCls": "badge-waiting",
       "status": "Awaiting approval",
       "date": "11/25",
       "jiraKey": "COP-2181",
       "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "reactions": [
-        "👀",
-        "❓"
-      ],
+      "reactions": ["eyes-right (custom 👀)", "❓"],
       "reactionsUnread": false
     },
     {
       "author": "Kailyn Jelniker",
       "initials": "KJ",
-      "color": "#E67E22",
-      "summary": "UHG: split the ordering Jotform so the Job Requestor and On-Site Contact submit job and scheduling details separately.",
+      "color": "#2E7D32",
+      "summary": "UHG wants to split the ordering Jotform into two parts so the job requestor and the on-site contact fill out different sections (scheduling details filled in by the on-site contact).",
       "statusCls": "badge-investigating",
-      "status": "Handed to Snehal",
+      "status": "Investigating",
       "date": "8/31",
       "jiraKey": "COP-2096",
-      "note": "Snehal Meled is coordinating and asked Kailyn for client details 9/8; open since 8/31, check ticket status.",
+      "note": "Open with Ricardo and Snehal; Ricardo owes the Jotform and automation design.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)",
-      "reactions": [
-        "👀"
-      ],
+      "reactions": ["👀"],
       "reactionsUnread": false
     }
   ]
