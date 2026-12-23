@@ -1,9 +1,109 @@
-{"lastUpdated":"2026-12-23T03:15:00Z","threads":[
-{"author":"Freddy Arias","initials":"FA","color":"#2E7D9A","summary":"Heartland Dental jobs are coming in without a CL Price Code (examples JOBID6737715211416826121 and JOBID6737722325213706768); wants to know why and have it fixed.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2218","note":"Ricardo owes root cause and fix for the missing CL Price Code on Heartland Dental jobs.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:23 AM)","reactions":["👀"],"reactionsUnread":false},
-{"author":"Freddy Arias","initials":"FA","color":"#2E7D9A","summary":"Upperline Health contact is not receiving automated emails; wants Upperline back on normal automations, keeping only UPPERHEALTHPACESETTER jobs on the custom Pacesetter setup.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2186","note":"Ricardo owes the email automation change; request added to existing COP-2186.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:55 AM)","reactions":["👀"],"reactionsUnread":false},
-{"author":"Don Fraser","initials":"DF","color":"#B5651D","summary":"For JOBID6728285888514409168 (CE Group - Vital Care) a manually added Additional Details note appeared only in the client confirmation email, not in tech or reminder emails.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2219","note":"Ricardo owes an explanation of why manual Additional Details are not carried to tech and reminder emails.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Don Fraser 12/22 11:57 AM)","reactions":["👀"],"reactionsUnread":false},
-{"author":"Caitlin Suh","initials":"CS","color":"#3F8F5B","summary":"Client requests 40 360 photos on JOBID6719605720944128324 (Vocon Digital 5); asks how to flag the count for techs and charge the client.","statusCls":"badge-waiting","status":"Waiting on Kailyn","date":"12/22","jiraKey":"COP-2220","note":"Ricardo asked Kailyn Jelniker (5:20 PM) how to charge 360s since Vocon Digital (5) has no 360 fee in MP Client; Kailyn owes the next answer.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 1:23 PM)","reactions":["👀","👍"],"reactionsUnread":false},
-{"author":"Caitlin Suh","initials":"CS","color":"#3F8F5B","summary":"MOWAXBATCH5DEC26STORE164 confirmation email showed CT payout $249.54 while Airtable shows the correct VHT payout of $196.74.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2131","note":"Added to open COP-2131 (assigned to Adjet Kodia); Caitlin confirmed the summary, waiting on the fix.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 9:25 AM)","reactions":["👀"],"reactionsUnread":false},
-{"author":"Kailyn Jelniker","initials":"KJ","color":"#8E44AD","summary":"Setting up Choice Hotels (7) effective 2/1/27 with a 5% discount; asks whether to use Choice4 plus Discount Rate or a new custom pricebook, and which other MP Client Data fields matter.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2216","note":"Ricardo owes guidance on the pricebook approach and MP Client Data fields for Choice.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:06 AM)","reactions":["👀","❤️"],"reactionsUnread":false},
-{"author":"Ryan Morrow","initials":"RM","color":"#C0392B","summary":"Griffis Residential (11) has money and time but shows Contract Expired; asks the cause and the fix so coordinators can correct similar MP Client issues themselves.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2217","note":"Ricardo owes root cause and a self-serve fix for the Contract Expired status.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/22 9:26 AM)","reactions":["👀"],"reactionsUnread":false}
-]}
+{
+  "lastUpdated": "2026-12-23T16:51:59.610Z",
+  "threads": [
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#2E7D9A",
+      "summary": "Upperline Health contact is not receiving automated emails; wants Upperline back on normal automations, keeping only UPPERHEALTHPACESETTER jobs on the custom Pacesetter setup.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2186",
+      "note": "Ricardo owes the email automation change; request added to existing COP-2186.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:55 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "author": "Don Fraser",
+      "initials": "DF",
+      "color": "#B5651D",
+      "summary": "For JOBID6728285888514409168 (CE Group - Vital Care) a manually added Additional Details note appeared only in the client confirmation email, not in tech or reminder emails.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2219",
+      "note": "Ricardo owes an explanation of why manual Additional Details are not carried to tech and reminder emails.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Don Fraser 12/22 11:57 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#3F8F5B",
+      "summary": "Client requests 40 360 photos on JOBID6719605720944128324 (Vocon Digital 5); asks how to flag the count for techs and charge the client.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on Kailyn",
+      "date": "12/22",
+      "jiraKey": "COP-2220",
+      "note": "Ricardo asked Kailyn Jelniker (5:20 PM) how to charge 360s since Vocon Digital (5) has no 360 fee in MP Client; Kailyn owes the next answer.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 1:23 PM)",
+      "reactions": [
+        "👀",
+        "👍"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#3F8F5B",
+      "summary": "MOWAXBATCH5DEC26STORE164 confirmation email showed CT payout $249.54 while Airtable shows the correct VHT payout of $196.74.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2131",
+      "note": "Added to open COP-2131 (assigned to Adjet Kodia); Caitlin confirmed the summary, waiting on the fix.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 9:25 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#8E44AD",
+      "summary": "Setting up Choice Hotels (7) effective 2/1/27 with a 5% discount; asks whether to use Choice4 plus Discount Rate or a new custom pricebook, and which other MP Client Data fields matter.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2216",
+      "note": "Ricardo owes guidance on the pricebook approach and MP Client Data fields for Choice.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:06 AM)",
+      "reactions": [
+        "👀",
+        "❤️"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "author": "Ryan Morrow",
+      "initials": "RM",
+      "color": "#C0392B",
+      "summary": "Griffis Residential (11) has money and time but shows Contract Expired; asks the cause and the fix so coordinators can correct similar MP Client issues themselves.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2217",
+      "note": "Ricardo owes root cause and a self-serve fix for the Contract Expired status.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Ryan Morrow 12/22 9:26 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "lastVerified": "2026-12-22"
+    }
+  ]
+}
