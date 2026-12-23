@@ -1,8 +1,87 @@
-{"lastUpdated":"2026-12-23T18:20:00Z","threads":[
-{"author":"Caitlin Suh","initials":"CS","color":"#2E86AB","summary":"JOBID6719605720944128324: client wants 40 360 photos; asks how to flag the count in tech notes and charge the client.","statusCls":"badge-waiting","status":"Waiting on internal answer","date":"12/22","jiraKey":"COP-2220","note":"Vocon Digital (5) has no 360 fee in its MP Client record; Ricardo asked Kailyn Jelniker how to charge it and is waiting on her.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 1:23 PM)","reactions":["👀"],"reactionsUnread":false},
-{"author":"Don Fraser","initials":"DF","color":"#C0392B","summary":"CE Group job JOBID6728285888514409168: a manually added Additional Details note reached only the client confirmation, not tech or reminder emails.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2219","note":"Ricardo owes root cause on why the manual note is missing from tech and reminder emails.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Don Fraser 12/22 11:57 AM)","reactions":["👀"],"reactionsUnread":false},
-{"author":"Freddy Arias","initials":"FA","color":"#27AE60","summary":"Upperline Health contact is not receiving automated emails; asks to restore normal automations except for UPPERHEALTHPACESETTER jobs.","statusCls":"badge-investigating","status":"Investigating","date":"12/22","jiraKey":"COP-2186","note":"Freddy added example JOBID6738511477589603669 on 12/23; Ricardo owes the automation change.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:55 AM)","reactions":["👀"],"reactionsUnread":false},
-{"author":"Kailyn Jelniker","initials":"KJ","color":"#E67E22","summary":"New Choice pricing: Choice Hotels (7) starts 2/1/27 with a 5% discount; asks how to set up the MP Client and which fields matter.","statusCls":"badge-todo","status":"To do","date":"12/22","jiraKey":"COP-2216","note":"Ricardo owes MP Client setup guidance; ticket not yet started.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:06 AM)","reactions":["👀","❤️"],"reactionsUnread":false},
-{"author":"Stephenie Yong","initials":"SY","color":"#7A4FB5","summary":"Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.","statusCls":"badge-waiting","status":"Awaiting approval","date":"11/25","jiraKey":"COP-2181","note":"Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)","reactions":["👀","❓"],"reactionsUnread":false},
-{"author":"Kailyn Jelniker","initials":"KJ","color":"#E67E22","summary":"UHG: split the ordering Jotform so the Job Requestor and On-Site Contact submit job and scheduling details separately.","statusCls":"badge-investigating","status":"Handed to Snehal","date":"8/31","jiraKey":"COP-2096","note":"Snehal Meled is coordinating and asked Kailyn for client details 9/8; open since 8/31, check ticket status.","url":"https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)","reactions":["👀"],"reactionsUnread":false}
-]}
+{
+  "lastUpdated": "2026-12-23T18:13:28.705Z",
+  "threads": [
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#2E86AB",
+      "summary": "JOBID6719605720944128324: client wants 40 360 photos; asks how to flag the count in tech notes and charge the client.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on internal answer",
+      "date": "12/22",
+      "jiraKey": "COP-2220",
+      "note": "Vocon Digital (5) has no 360 fee in its MP Client record; Ricardo asked Kailyn Jelniker how to charge it and is waiting on her.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 1:23 PM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#27AE60",
+      "summary": "Upperline Health contact is not receiving automated emails; asks to restore normal automations except for UPPERHEALTHPACESETTER jobs.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "12/22",
+      "jiraKey": "COP-2186",
+      "note": "Freddy added example JOBID6738511477589603669 on 12/23; Ricardo owes the automation change.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:55 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#E67E22",
+      "summary": "New Choice pricing: Choice Hotels (7) starts 2/1/27 with a 5% discount; asks how to set up the MP Client and which fields matter.",
+      "statusCls": "badge-todo",
+      "status": "To do",
+      "date": "12/22",
+      "jiraKey": "COP-2216",
+      "note": "Ricardo owes MP Client setup guidance; ticket not yet started.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:06 AM)",
+      "reactions": [
+        "👀",
+        "❤️"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB5",
+      "summary": "Asks to remove the 'NOTE: Photography Services' text from the confirmation email because it confuses techs on scans where it does not apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": [
+        "👀",
+        "❓"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#E67E22",
+      "summary": "UHG: split the ordering Jotform so the Job Requestor and On-Site Contact submit job and scheduling details separately.",
+      "statusCls": "badge-investigating",
+      "status": "Handed to Snehal",
+      "date": "8/31",
+      "jiraKey": "COP-2096",
+      "note": "Snehal Meled is coordinating and asked Kailyn for client details 9/8; open since 8/31, check ticket status.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    }
+  ]
+}
