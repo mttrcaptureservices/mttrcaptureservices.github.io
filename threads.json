@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:13:28.705Z",
+  "lastUpdated": "2026-12-23T20:08:31.955Z",
   "threads": [
     {
       "author": "Caitlin Suh",
@@ -14,39 +14,6 @@
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 1:23 PM)",
       "reactions": [
         "👀"
-      ],
-      "reactionsUnread": false
-    },
-    {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#27AE60",
-      "summary": "Upperline Health contact is not receiving automated emails; asks to restore normal automations except for UPPERHEALTHPACESETTER jobs.",
-      "statusCls": "badge-investigating",
-      "status": "Investigating",
-      "date": "12/22",
-      "jiraKey": "COP-2186",
-      "note": "Freddy added example JOBID6738511477589603669 on 12/23; Ricardo owes the automation change.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Freddy Arias 12/22 10:55 AM)",
-      "reactions": [
-        "👀"
-      ],
-      "reactionsUnread": false
-    },
-    {
-      "author": "Kailyn Jelniker",
-      "initials": "KJ",
-      "color": "#E67E22",
-      "summary": "New Choice pricing: Choice Hotels (7) starts 2/1/27 with a 5% discount; asks how to set up the MP Client and which fields matter.",
-      "statusCls": "badge-todo",
-      "status": "To do",
-      "date": "12/22",
-      "jiraKey": "COP-2216",
-      "note": "Ricardo owes MP Client setup guidance; ticket not yet started.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 12/22 9:06 AM)",
-      "reactions": [
-        "👀",
-        "❤️"
       ],
       "reactionsUnread": false
     },
