@@ -1,6 +1,55 @@
 {
-  "lastUpdated": "2026-12-23T16:20:00-08:00",
+  "lastUpdated": "2026-12-24T04:26:14.798Z",
   "threads": [
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#C2185B",
+      "summary": "Client wants 40 360 photos on JOBID6719605720944128324 and asks how to flag the count in tech notes and charge the client for the additional 360s.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on team input",
+      "date": "12/22",
+      "jiraKey": "COP-2220",
+      "note": "Vocon Digital (5) has no 360 fee in its MP Client record; Ricardo asked Kailyn Jelniker how to charge it, and Kailyn owes the answer.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Caitlin Suh 12/22 1:23 PM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB5",
+      "summary": "Asks to remove (or make conditional) the 'NOTE: Photography Services' text from the confirmation email because techs re-scan or abandon jobs where it does not apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "reactions": [
+        "eyes-right (custom 👀)",
+        "❓"
+      ],
+      "reactionsUnread": false
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#2E7D32",
+      "summary": "UHG wants to split the ordering Jotform into two parts so the job requestor and the on-site contact fill out different sections (scheduling details filled in by the on-site contact).",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "8/31",
+      "jiraKey": "COP-2096",
+      "note": "Open with Ricardo and Snehal; Ricardo owes the Jotform and automation design.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false
+    },
     {
       "author": "Troy Lowry",
       "initials": "TL",
@@ -12,7 +61,9 @@
       "jiraKey": "COP-2230",
       "note": "Ricardo asked Troy for an example JobID at 3:15 PM; Troy owes the next reply.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798058619138",
-      "reactions": ["👀"],
+      "reactions": [
+        "👀"
+      ],
       "reactionsUnread": false
     }
   ]
