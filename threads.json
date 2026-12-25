@@ -1,1 +1,19 @@
-{"lastUpdated":"2026-12-25T10:05:00-08:00","threads":[{"author":"Caitlin Suh","initials":"CS","color":"#0d9488","summary":"Client wants 40 360 photos on JOBID6719605720944128324; asks how to flag the count in tech notes and charge the customer.","statusCls":"badge-waiting","status":"Waiting on Kailyn","date":"12/22","jiraKey":"COP-2220","note":"Vocon Digital (5) has no 360 fee in its MP Client record; Ricardo asked Kailyn Jelniker how to charge it and calculate the 40 360s.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797974596211","reactions":["👀"],"reactionsUnread":false},{"author":"Troy Lowry","initials":"TL","color":"#7c3aed","summary":"Floor plans/attachments from the Jotform land in the Spec Ops 2.0 base but not in the Global base fields, so the client dashboard can't show them.","statusCls":"badge-waiting","status":"Waiting on requester","date":"12/23","jiraKey":"COP-2230","note":"Ricardo asked Troy for one example JobID; Troy owes the next reply.","url":"https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798058619138","reactions":["👀"],"reactionsUnread":false}]}
+{
+  "lastUpdated": "2026-12-25T23:40:00Z",
+  "threads": [
+    {
+      "author": "Troy Lowry",
+      "initials": "TL",
+      "color": "#C0392B",
+      "summary": "Floor plans and attachments submitted via the Jotform land in the Spec Ops 2.0 base but not in the Global base floor plans/attachments field, so the client dashboard cannot show them.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/23",
+      "jiraKey": "COP-2230",
+      "note": "Ricardo asked Troy for an example JobID on 12/23 3:15 PM; Troy owes the reply.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Troy Lowry 12/23 12:43 PM)",
+      "reactions": ["👀"],
+      "reactionsUnread": false
+    }
+  ]
+}
