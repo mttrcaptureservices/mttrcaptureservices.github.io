@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-25T16:20:00-08:00",
+  "lastUpdated": "2026-12-25T20:50:00-08:00",
   "threads": [
     {
       "author": "Caitlin Suh",
       "initials": "CS",
-      "color": "#d9534f",
-      "summary": "Job JOBID6719605720944128324: client requests 40 360 photos; asks how to flag the count in tech notes and charge the client.",
+      "color": "#8e6bbf",
+      "summary": "Client wants 40 360 photos on JOBID6719605720944128324; asked how to flag the count in tech notes and charge the client.",
       "statusCls": "badge-investigating",
       "status": "Investigating",
       "date": "12/22",
       "jiraKey": "COP-2220",
-      "note": "Vocon Digital (5) has no 360 fee in its MP Client record; Ricardo asked Kailyn Jelniker how to charge it, so Kailyn owes the next answer.",
+      "note": "Vocon Digital (5) has no 360 fee in MP Client record; Ricardo owes pricing guidance to Kailyn/Caitlin.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support, message id 1797974596211)",
       "reactions": ["👀"],
       "reactionsUnread": false
@@ -18,13 +18,13 @@
     {
       "author": "Troy Lowry",
       "initials": "TL",
-      "color": "#5b9bd5",
-      "summary": "Floor plans and attachments submitted via Jotform land in Spec Ops 2.0 but not in the Global base fields that feed the client dashboard.",
+      "color": "#2a7fb8",
+      "summary": "Floor plans and attachments from the Jotform land in Spec Ops 2.0 base but not in the Global base fields, so the client dashboard cannot show them.",
       "statusCls": "badge-waiting",
       "status": "Waiting on requester",
       "date": "12/23",
       "jiraKey": "COP-2230",
-      "note": "Ricardo asked Troy for one example JobID; Troy owes the next action.",
+      "note": "Ricardo asked Troy for an example JobID; Troy owes the next reply.",
       "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support, message id 1798058619138)",
       "reactions": ["👀"],
       "reactionsUnread": false
