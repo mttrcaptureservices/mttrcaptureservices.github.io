@@ -1,22 +1,32 @@
 {
-  "lastUpdated": "2026-12-29T16:08:00.401Z",
+  "lastUpdated": "2026-12-29T19:15:08.593Z",
   "threads": [
     {
-      "author": "Freddy Arias",
-      "initials": "FA",
-      "color": "#00838F",
-      "summary": "Asked on 12/23 to resend the Upperline Health confirmations that had gone to the Pacesetter contact instead.",
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#2E7D32",
+      "summary": "Sunoco (2) and (3) total usage in MP Client Data does not match completed/CLM jobs in Airtable.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting decision",
+      "date": "12/29",
+      "jiraKey": "COP-2233",
+      "note": "131 Sunoco (2) records have no MP Client link, 60 billed, $15,458.92 not counted. Jobs are Validated, so the relink needs Accounting to agree. Sunoco (3) was sync delay, cleared.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798567227824?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1798567227824&createdTime=1798567227824",
+      "owner": "Ricardo Guzman",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "author": "Caitlin Suh",
+      "initials": "CS",
+      "color": "#8e6bbf",
+      "summary": "CT payout for JOBID6485300958124615604 not showing in Tipalti; asked to include it in the next payout import.",
       "statusCls": "badge-waiting",
       "status": "Waiting on requester",
-      "date": "12/22",
-      "jiraKey": "COP-2186",
-      "note": "Resend not confirmed. Two Holmsten jobs on 1/9 are still ahead. Asked Freddy on 12/29 whether the contact received them; Ricardo owes the resend if not.",
-      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797965757775?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797965757775&createdTime=1797965757775",
-      "reactions": [
-        "✅"
-      ],
-      "reactionsUnread": false,
-      "owner": "Freddy Arias",
+      "date": "12/29",
+      "jiraKey": "COP-2234",
+      "note": "$1,046.58 was marked exported 3/22 but is in no payout file found. Job is Validated; Caitlin asked to confirm with Angelina that Accounting agrees to re-queue. 20 more invoices share the pattern.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798566190705?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1798566190705&createdTime=1798566190705",
+      "owner": "Caitlin Suh",
       "lastVerified": "2026-12-29"
     },
     {
