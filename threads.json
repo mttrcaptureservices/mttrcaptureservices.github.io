@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T20:15:19.332Z",
+  "lastUpdated": "2026-12-29T21:08:49.980Z",
   "threads": [
     {
       "author": "Kailyn Jelniker",
@@ -7,12 +7,12 @@
       "color": "#2E7D32",
       "summary": "Somerled Designs (2): -150 in Adjustment Job Rate does not change the Job Rate on JOBID6709318405317811939",
       "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
+      "status": "Awaiting decision",
       "date": "12/29",
       "jiraKey": "COP-2235",
-      "note": "The client fee also repriced two jobs already accrued in November. Asked Kailyn to confirm what the November invoice showed. Both jobs are validated, so Accounting needs to agree before any change.",
+      "note": "Kailyn asked at 12:58 PM on 12/29 for Custom Job Rate to allow negative numbers. Not changed: live billing field, needs the go-ahead from Ricardo. Also asked her which job she means, since 423.83 matches the other one. Both originals are validated, so Accounting needs to agree. Adjustment lines accrue 12/30.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798571843951?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1798571843951&createdTime=1798571843951",
-      "owner": "Kailyn Jelniker",
+      "owner": "Ricardo Guzman",
       "lastVerified": "2026-12-29"
     },
     {
