@@ -1,6 +1,20 @@
 {
-  "lastUpdated": "2026-12-29T19:15:08.593Z",
+  "lastUpdated": "2026-12-29T20:15:19.332Z",
   "threads": [
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#2E7D32",
+      "summary": "Somerled Designs (2): -150 in Adjustment Job Rate does not change the Job Rate on JOBID6709318405317811939",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/29",
+      "jiraKey": "COP-2235",
+      "note": "The client fee also repriced two jobs already accrued in November. Asked Kailyn to confirm what the November invoice showed. Both jobs are validated, so Accounting needs to agree before any change.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798571843951?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1798571843951&createdTime=1798571843951",
+      "owner": "Kailyn Jelniker",
+      "lastVerified": "2026-12-29"
+    },
     {
       "author": "Kailyn Jelniker",
       "initials": "KJ",
@@ -21,12 +35,12 @@
       "color": "#8e6bbf",
       "summary": "CT payout for JOBID6485300958124615604 not showing in Tipalti; asked to include it in the next payout import.",
       "statusCls": "badge-waiting",
-      "status": "Waiting on requester",
+      "status": "Awaiting requeue",
       "date": "12/29",
       "jiraKey": "COP-2234",
-      "note": "$1,046.58 was marked exported 3/22 but is in no payout file found. Job is Validated; Caitlin asked to confirm with Angelina that Accounting agrees to re-queue. 20 more invoices share the pattern.",
+      "note": "Caitlin relayed on 12/29 that Angelina (AP) is fine with re-queuing the payout. Not re-queued yet: the job is Complete, so it needs the go-ahead from Ricardo. Must be back in the queue before the Sunday 1/3 export.",
       "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798566190705?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1798566190705&createdTime=1798566190705",
-      "owner": "Caitlin Suh",
+      "owner": "Ricardo Guzman",
       "lastVerified": "2026-12-29"
     },
     {
