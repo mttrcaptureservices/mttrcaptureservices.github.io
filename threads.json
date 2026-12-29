@@ -1,19 +1,41 @@
 {
-  "lastUpdated": "2026-12-25T20:50:00-08:00",
+  "lastUpdated": "2026-12-29T15:10:09.303Z",
   "threads": [
+    {
+      "author": "Freddy Arias",
+      "initials": "FA",
+      "color": "#00838F",
+      "summary": "Asked on 12/23 to resend the Upperline Health confirmations that had gone to the Pacesetter contact instead.",
+      "statusCls": "badge-waiting",
+      "status": "Waiting on requester",
+      "date": "12/22",
+      "jiraKey": "COP-2186",
+      "note": "Resend not confirmed. Two Holmsten jobs on 1/9 are still ahead. Asked Freddy on 12/29 whether the contact received them; Ricardo owes the resend if not.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797965757775?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797965757775&createdTime=1797965757775",
+      "reactions": [
+        "✅"
+      ],
+      "reactionsUnread": false,
+      "owner": "Freddy Arias",
+      "lastVerified": "2026-12-29"
+    },
     {
       "author": "Caitlin Suh",
       "initials": "CS",
       "color": "#8e6bbf",
       "summary": "Client wants 40 360 photos on JOBID6719605720944128324; asked how to flag the count in tech notes and charge the client.",
-      "statusCls": "badge-investigating",
-      "status": "Investigating",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting decision",
       "date": "12/22",
       "jiraKey": "COP-2220",
-      "note": "Vocon Digital (5) has no 360 fee in MP Client record; Ricardo owes pricing guidance to Kailyn/Caitlin.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support, message id 1797974596211)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "note": "Vocon Digital (5) has no 360 fee in its MP Client record. Ricardo asked Kailyn on 12/22 how to charge it and calculate the 40 360s; no answer yet.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1797974596211?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1797974596211&createdTime=1797974596211",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Kailyn Jelniker",
+      "lastVerified": "2026-12-29"
     },
     {
       "author": "Troy Lowry",
@@ -25,9 +47,39 @@
       "date": "12/23",
       "jiraKey": "COP-2230",
       "note": "Ricardo asked Troy for an example JobID; Troy owes the next reply.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support, message id 1798058619138)",
-      "reactions": ["👀"],
-      "reactionsUnread": false
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1798058619138?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1798058619138&createdTime=1798058619138",
+      "reactions": [
+        "👀"
+      ],
+      "reactionsUnread": false,
+      "owner": "Troy Lowry",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "author": "Stephenie Yong",
+      "initials": "SY",
+      "color": "#7A4FB5",
+      "summary": "Asks to remove (or make conditional) the NOTE: Photography Services text from the confirmation email because techs re-scan or abandon jobs where it does not apply.",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting approval",
+      "date": "11/25",
+      "jiraKey": "COP-2181",
+      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved. Ticket still To Do on 12/29; thread not re-read.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
+      "owner": "Kailyn Jelniker"
+    },
+    {
+      "author": "Kailyn Jelniker",
+      "initials": "KJ",
+      "color": "#2E7D32",
+      "summary": "UHG wants to split the ordering Jotform into two parts so the job requestor and the on-site contact fill out different sections.",
+      "statusCls": "badge-investigating",
+      "status": "Investigating",
+      "date": "8/31",
+      "jiraKey": "COP-2096",
+      "note": "Ticket is On-Hold and assigned to Snehal as of 12/29; thread not re-read.",
+      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)",
+      "owner": "Snehal Meled"
     }
   ]
 }
