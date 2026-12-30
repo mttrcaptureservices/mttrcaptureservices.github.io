@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T03:07:21.268Z",
+  "lastUpdated": "2026-12-30T05:58:20.918Z",
   "threads": [
     {
       "author": "Caitlin Suh",
@@ -57,25 +57,27 @@
       "color": "#7A4FB5",
       "summary": "Asks to remove (or make conditional) the NOTE: Photography Services text from the confirmation email because techs re-scan or abandon jobs where it does not apply.",
       "statusCls": "badge-waiting",
-      "status": "Awaiting approval",
+      "status": "Awaiting decision",
       "date": "11/25",
       "jiraKey": "COP-2181",
-      "note": "Waiting on Kailyn Jelniker to approve removing the language (asked 11/30); Ricardo owes the change once approved. Ticket still To Do on 12/29; thread not re-read.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Stephenie Yong 11/25 5:56 AM)",
-      "owner": "Kailyn Jelniker"
+      "note": "Thread read 12/29: Ricardo asked Kailyn on 12/1 whether to remove the line (Gisele and Stephenie support it, Gisele noted other regions may rely on it). No answer in 28 days. Ricardo makes the change once Kailyn decides.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1795615001619?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1795615001619&createdTime=1795615001619",
+      "owner": "Kailyn Jelniker",
+      "lastVerified": "2026-12-29"
     },
     {
       "author": "Kailyn Jelniker",
       "initials": "KJ",
       "color": "#2E7D32",
       "summary": "UHG wants to split the ordering Jotform into two parts so the job requestor and the on-site contact fill out different sections.",
-      "statusCls": "badge-investigating",
-      "status": "Investigating",
+      "statusCls": "badge-waiting",
+      "status": "Awaiting client details",
       "date": "8/31",
       "jiraKey": "COP-2096",
-      "note": "Ticket is On-Hold and assigned to Snehal as of 12/29; thread not re-read.",
-      "url": "https://teams.cloud.microsoft/ (Capture Services Applications Support > Posts, Kailyn Jelniker 8/31 11:49 AM)",
-      "owner": "Snehal Meled"
+      "note": "Thread read 12/29: Ricardo told Claude to disengage on 8/31 and hand to Snehal. Last message is Snehal asking Kailyn for the full UHG change list (9/8). Jira On-Hold. Kailyn shared a UHG New Jotform Workflow doc about 12/22, outside this thread. No Clark action.",
+      "url": "https://teams.microsoft.com/l/message/19:4c70dfd82c184969b216c59dbd59aa4b@thread.tacv2/1788202147147?tenantId=9a64e7ca-363f-441c-9aa7-4f85977c09f1&groupId=9f62a32c-6bf2-4db5-ba72-a88d34c91f9b&teamName=Matterport&channelName=Capture%20Services%20Applications%20Support&parentMessageId=1788202147147&createdTime=1788202147147",
+      "owner": "Snehal Meled",
+      "lastVerified": "2026-12-29"
     }
   ]
 }
